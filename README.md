@@ -1,6 +1,6 @@
 # Research Paper Deception Detection — START HERE
 
-Space: **Research Paper Deception Detection** (slug `research-paper-deception-detection`) — papers loaded there for analysis; scores are risk signals, not proof.
+Space: **Research Paper Deception Detection** (slug `research-paper-deception-detection`) — papers loaded there as a literature library.
 
 ## Folder guide
 | Folder | What is inside |
