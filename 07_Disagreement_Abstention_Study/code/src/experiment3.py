@@ -18,7 +18,7 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).parent))
-from pilot import load_liar, load_opspam, style_features
+from pilot import load_liar, load_opspam, style_features, boot_diff
 from experiment2 import load_fakeorreal, structured_scores, fit_stack, add_stack, cell_metrics
 from metrics import ensemble_pred
 
@@ -113,6 +113,7 @@ def main():
              for d, fr in datasets.items()}
 
     results = {"model": args.model, "seeds": args.seeds, "runs": []}
+    pred_frames = []
     for source, frames in datasets.items():
         ytr = frames["train"]["y"].values
         word_vec = TfidfVectorizer(ngram_range=(1, 2), max_features=30000,
@@ -149,7 +150,17 @@ def main():
                        "transformer_only_accuracy": round(
                            float(((tprobs[target] >= 0.5).astype(int) == y).mean()), 4),
                        **cell_metrics(y, probs, scores)}
+                run["bootstrap_auroc_combined_minus_confidence"] = boot_diff(
+                    y, ensemble_pred(probs), scores["combined_stack"],
+                    scores["confidence_1msp"])
                 results["runs"].append(run)
+                pf = pd.DataFrame({"source": source, "target": target, "seed": seed,
+                                   "y": y, "pred": ensemble_pred(probs),
+                                   "p_transformer": probs[:, 0], "p_word_lr": probs[:, 1],
+                                   "p_style_rf": probs[:, 2]})
+                for k, v in scores.items():
+                    pf[f"score_{k}"] = v
+                pred_frames.append(pf)
                 print(source, "->", target, seed, "acc", run["accuracy"],
                       "transformer acc", run["transformer_only_accuracy"],
                       "combAUROC", run["scores"]["combined_stack"]["error_auroc"],
@@ -164,6 +175,7 @@ def main():
                          "transformer_only_accuracy": r["transformer_only_accuracy"],
                          "score": sname, **s})
     pd.DataFrame(rows).to_csv(out / "summary.csv", index=False)
+    pd.concat(pred_frames).to_csv(out / "predictions.csv", index=False)
     print("saved to", out)
 
 
