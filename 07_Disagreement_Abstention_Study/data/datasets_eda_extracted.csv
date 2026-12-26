@@ -1,0 +1,61 @@
+EDA OF DATASETS ,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6
+,,,,,,
+,,,,,,
+,,,,,,
+Dataset Name,Source,Language,Dataset Size,No. of Features,Class Distribution,Balance/Unbalance
+LIAR,Public benchmark,English,"12,836 samples",6 main labels / multiple metadata fields,"6 classes (pants-fire, false, barely-true, half-true, mostly-true, true)",Imbalanced
+SMS Spam Collection,Public,English,"5,574 messages","2 columns (label, text)","Ham: 4,827, Spam: 747 (Hugging Face)",Imbalanced
+Enron-Spam,Public,English,"~35,000+ emails (varies by version)",Usually text + label,Spam/Ham,Imbalanced
+Zenodo COVID Fake News,Kaggle,English,"~5,800 Twitter conversations",Text + metadata,Rumor / Non-rumor,Slightly imbalanced
+Rashkin-Politifact,Public,English,Varies by version (~10k+),Text + label,Fake/Real,Usually balanced
+FNN-GossipCop,Part of FakeNewsNet,English,"~22,000 articles",Text + metadata,Fake/Real,Slightly imbalanced
+FNN-PolitiFact,Part of FakeNewsNet,English,"~1,056 articles",Text + metadata,Fake/Real,Slightly imbalanced
+PHEME,Public rumor dataset,English,"44,898 articles","title, text, subject, date","Fake: 23,481 / Real: 21,417",Nearly balanced
+ISOT Fake News,Public,English,varies,Text + label,Fake/Real,Depends on version
+Fakeddit,Public,English,"~6,335 articles",text/title/label,Fake/Real,Balanced or near-balanced
+Fake-or-Real News,Public,English,6335,"Text, title",2 (fake/real),Mostly balanced
+Kaggle Fake News,Public,English,20800,"Text, title, author",2,No
+Fake Job Posting,Public,English,17880,"Job title, description, company profile, metadata",~16k real / ~800 fake,Highly imbalanced
+Fake News Dataset (generic/Kaggle variants),Public,English,20k–40k,Text/title,2,Usually imbalanced
+Database of Non-fiction Tales,Public,English,7000,Text narratives,2,yes
+Open-domain Deception,Public,English,7000,text,2,Slight imbalance
+Cross-cultural Deception,Public,English,"1,000–3,000","Text, linguistic patterns",2,Usually balanced
+Deceptive Opinion Spam,Public,English,1600,Hotel reviews text,800 truthful / 800 deceptive,Balanced
+LIAR-PLUS,Public,English,12836,"Statement, speaker, party, context, justification",6,NO
+TAPACO,Public,English,1.1M,text,,
+COVID-19 Dataset,Public,English,10k–20k,Tweets/news text,3,No
+FakeNewsNet,Public,English,23k+ articles,"Text, images, social context, user behavior",2,No
+LIAR-New,Public,English,12k,Similar to LIAR with revisions,6,Imbalanced
+CT-FAN-22,Public,Chinese (typically),40k,Chinese text/news,,Often imbalanced
+CT-FAN-21,Public,Chinese (typically),20k,Chinese text/news,,No
+Chinese Rumor Dataset,Public,Chinese (typically),5k–10k,Social media text,,No
+Celebrity Dataset,Public,English,,,,
+FakeNewsAMT,Public,English,,,,
+WEIBO2,Public,Chinese (typically),,,,
+Twitter15,Public,English,"1,490 events","Tweets, propagation structure",4,No
+Twitter16,Public,English,818 events,"Tweets, propagation structure",4,Imbalanced
+Constraint dataset,Public,English,,,,
+Weibo21,Public/academic,Chinese (typically),,,,
+Egyptian Football News Dataset,Public/academic,Arabic,,,,
+Syrian War Fake News Dataset,Public/academic,English,,,,
+Indian Fake News Dataset,Public/academic,Often English + Hindi ,,,,
+Dezinfo SK Fake News,Public/academic,Slovak,,,,
+Russia-Ukraine War Fake News,Public/academic,English,,,,
+French Fake News Detector,Public/academic,French,,,,
+Health Misinformation Dataset,Public/academic,English,,,,
+Filipino Fake News Dataset,Public/academic,English,,,,
+Chicago Hotel Reviews,Public/academic,English,,,,
+Spanish Fake News Corpus,Public/academic,Spanish,,,,
+US 2016 Presidential Election Dataset,Public/academic,English,,,,
+Real-life Trial Dataset,Public/academic,English,,,,
+Miami University Deception Detection Database,Public/academic,English,,,,
+Opinion Spam Dataset,Public/academic,English,,,,
+George McIntire dataset,Public/academic,English,,,,
+Buyer-Seller-Deception-Game Dataset,/ researcher-created datasets,English,,,,
+EmotioNet,/ researcher-created datasets,English,,,,
+AffectNet,/ researcher-created datasets,English,,,,
+House Showing,/ researcher-created datasets,English,,,,
+Charity,/ researcher-created datasets,English,,,,
+Deal or No Deal,/ researcher-created datasets,English,,,,
+LIARS’ BENCH,/ researcher-created datasets,English,,,,
+Synthetic benchmark dataset,researcher-created datasets,English,,,,

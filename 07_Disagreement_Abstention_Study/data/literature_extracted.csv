@@ -1,0 +1,624 @@
+Authors,Year,Dataset,Classification Technique(s),Evaluation Matric(s), Main Purpose,Result Comparison,Limitation,Future Work
+Mark Mifsud,2021,          LIAR Dataset,"Models used in this Paper
+Used transformer-based language models (BERT, RoBERTa, ALBERT) with neural network classifier","BERT base + FcNN   = 48.0%     Accuracy
+ROBERTa_Large + FcNN = 47.9% Accuracy",Detect fake news,"BERT best, ALBERT slightly better","Models are Biased
+Vulnerable to Attacks
+Dataset Issues
+Bigger Models ? Much Better
+Problem is “Ill-posed”","Improve dataset, better models"
+Sadat Shahriar,2021,"1  SMS Spam Collection Dataset
+2    Enron-Spam Datasets
+3  Zenodo-COVID Fake News Dataset
+4       Rashkin-Politifact
+5               FNN-GossipCop
+6            FNN-PolitiFact
+7                       LIAR
+8       PHEME Dataset","
+Models used in this Paper
+BERT (main model)
+SBERT (Sentence-BERT)
+
+Deep learning + NLP","Accuracy = 93.42%
+ F1-score = 93.22%","Detecting deception in a domain-independent way
+
+There is a universal pattern of deception in text","Ensemble model
+BERT","Limited text length
+Can't find exact deception location
+Bias exists
+Deception understanding is incomplete","Improve models for long text
+Detect exact deceptive part
+Reduce bias
+Study psychology of deception"
+Mohammad Hadi Goldani,2021,"ISOT dataset 
+LIAR dataset",Capsule Neural Networks,"Accuracy = 99.8% on IOST
+Test accuracy ? 39.5 on LIAR",To Solve the Fake news Problem,Better Accuracy on ISOT,LESS REAL DATA,integrating Advanced Metadata
+Nida Aslam,2021,LIAR DATASET,"Bi-LSTM + GRU (for text classification)
+
+Dense Neural Network
+
+Ensemble Technique",Accuracy (Bi-LSTM + GRU = 89.8%,Fake news spreads quickly on social media,"Bi-LSTM + GRU   Best model
+
+Dense Neural Network
+
+Ensemble Technique",Limited Dataset,Need real data to train
+Z Khanam1,2021,LIAR Dataset,"Naive Bayes
+Random Forest
+Support Vector Machine (SVM)
+K-Nearest Neighbors (KNN)
+Decision Tree
+XGBoost","XGBoost  Highest = (75%)
+SVM  = 73%
+Random Forest  =73%",: Build a model to classify news as Fake or Real using ML,XGBoost  Highest = (75%) Among best,low accuracy,need more feature to improve accuracy
+Santiago Alonso-Bartolome,2021,Fakeddit dataset,"Convolutional Neural Network (CNN)
+
+Bidirectional Long Short-Term Memory (BiLSTM)
+
+Bidirectional Encoder Representations from Transformers (BERT)","CNN (Text) = 61.6% Accuracy
+BiLSTM + CNN (Hybrid) = 61.6% Accuracy
+BERT (Base-uncased) =78.4% Accuracy",to develop and evaluate automated tools for the fine-grained classification,BERT BEST PERFORMING,"Dataset Imbalance:
+Information Loss from Truncation","Improving Fine-Grained Accuracy
+Exploring Advanced Architectures"
+Azka Kishwar,2021,"LIAR Dataset
+Fake-or-Real Dataset","SVM (Support Vector Machine)
+Logistic Regression
+Decision Tree
+Naïve Bayes
+KNN
+Deep Learning Models:
+CNN (Convolutional Neural Network)
+LSTM (Long Short-Term Memory)
+Embeddings:
+GloVe (Word Embeddings)
+BERT (Sentence Embeddings)","On LIAR Dataset:
+SVM  56%
+Logistic Regression  57%
+Decision Tree  51%
+Naïve Bayes (best)  60%
+KNN  52%
+On Fake-or-Real Dataset:
+SVM  68%
+Logistic Regression  64%
+Decision Tree  65%
+Naïve Bayes (best) ?90%
+KNN  64%
+
+Deep Learning Results
+On LIAR Dataset:
+CNN + GloVe ? 58%
+CNN + BERT ? 54%
+LSTM + GloVe (best) ? 59%
+LSTM + BERT ? 54%
+On Fake-or-Real Dataset:
+CNN + GloVe ? 88%
+CNN + BERT (best) ? 93%
+LSTM + GloVe ? 75%
+LSTM + BERT ? 88%",to test different models for fake news detection,"Machine Learning Best:
+ Naïve Bayes (Bi-gram)
+60% (LIAR)
+90% (Fake-or-Real)
+Deep Learning Best:
+ LSTM + GloVe ? 59% (LIAR)
+ CNN + BERT ? 93% (Fake-or-Real)","Short statements (LIAR) are harder to classify
+Low accuracy on LIAR dataset (around 50–60%)","more advanced deep learning models
+More Datasets"
+Arvin Hansrajh,2021,"LIAR Dataset
+ISOT Dataset","Machine Learning Models:
+Logistic Regression
+Support Vector Machine (SVM)
+Linear Discriminant Analysis (LDA)
+Stochastic Gradient Descent (SGD)
+Ridge Regression
+Main Technique:
+Blending Ensemble Learning (KEY CONTRIBUTION)","LIAR Dataset:
+Logistic Regression = 60.34%
+SVM =58.52%
+SGD = 58.72%
+Ridge = 57.68%
+LDA = 54.26%
+Blending Ensemble  =60.81% (Best)
+
+ISOT Dataset:
+Logistic Regression = 98.03%
+SVM = 98.38%
+SGD = 98.25%
+Ridge = 98.07%
+LDA = 97.87%
+Blending Ensemble = 98.48% (Best)",Can we improve fake news detection by combining multiple models instead of using just one?,"Blending Ensemble  =60.81% (Best) On LIAR DATASET
+
+Blending Ensemble = 98.48% (Best) ON ISOT","Data inconsistency ? affects predictions
+Model depends heavily on dataset quality","Use larger datasets
+Try different combinations of models"
+S Sweta Reddy,2022,LIAR DATASET,"Logistic Regression
+ XGBoost",THIS is Ensemble model Accuracy = 98%,Detect fake news automatically on social media using ensemble ML,Single Ensemble model ,Only LIAR dataset used; mostly political statements; generalization to other domains not discussed explicitly,Improve fake news detection for broader datasets
+Lorenzo Jaime Yu Flores,2022,"Kaggle Fake-News Dataset
+LIAR DATASET",BERT classifiers,%LabelFlip  How often model changes prediction after attack.,Test robustness of fake news detectors under adversarial attacks,"Model Performance Before Attacks on LIAR Dataset
+Accuracy = 29.4%
+Kaggle Fake-News 98.8%
+Label flip: 15.5% on Liar dataset
+","Do NOT truly understand semantics
+ Fail under negation
+Fail under political reversal","Use more datasets
+Deeper architectures
+Stronger adversarial attacks
+More robust fake news detectors"
+Deepjyoti Choudhury,2022,"LIAR Dataset , Fake Job Posting Dataset, Fake News Dataset (Kaggle)","Traditional Machine Learning Classifiers
+SVM, NB, RF ,LR
+Proposed Novel Approach
+Genetic Algorithm (GA)",ACCURACY,Develop a new approach to fake news detection,"LIAR Dataset SVM and Logistic Regression reached 61% accuracy.
+Fake Job Posting Dataset:Both SVM and Random Forest  accuracy of 97%
+Kaggle Fake News Dataset: SVM performed as the best classifier with 96% accuracy.","Computational Complexity
+Real-World Network Compatibility
+Dataset Imbalance",
+Shubha Mishra,2022,"Corpus
+LIAR Dataset
+Fake News Dataset ","Traditional Machine Learning:
+SVM, NB, RF ,LR KNN
+Deep Learning: (CNN) , (LSTM) , (Bi-LSTM),(GAN)","Accuracy (Acc)
+Precision (Prec)
+Recall (R)
+F1 Score (F1)",identify the most effective models for detecting,"Corpus Dataset: Bi-LSTM performed the best accuracy on 95%.
+Fake News Dataset GAN model achieved the highest accuracy at 87%
+Liar Dataset Naïve Bayes accuracy = 60%","Computational Complexity
+Cross-Domain Issues",
+Meenu Gupta,2022,"Database of Non-fiction Tales
+LIAR Dataset","Traditional Machine Learning:
+SVM, NB, RF ,LR KNN
+Deep Learning: (CNN) , (LSTM) , (Bi-LSTM)
+Text Representation : Bag of Words, TF-IDF (Term Frequency-Inverse Document Frequency),",Accuracy,A powerful text-only and hybrid neural network strategy to improve the identification of fake news.,"CNN model best perform in all text only modelaccuracy of 0.270
+Integrating text with ""All"" metadata in the hybrid CNN modelaccuracy of 0.274.
+: Bi-LSTMs did not perform well"," Data Bottleneck
+implementing more sophisticated algorithms",
+Subhadarshi Panda,2022,"1. Fake News
+ 2. Open-domain Deception
+ 3. Cross-cultural Deception 
+4. Deceptive Opinion Spam
+ 5. Liar Datasets","1. Logistic Regression with TF-IDF unigram features
+2. Logistic Regression with POS features
+3. BERT (Frozen + Unfrozen)
+4. DistilBERT (Frozen + Unfrozen)",Accuracy,"To study deception detection performance within-domain vs cross-domain,"," 1 BERT Unfrozen (Fine-tuned)
+2 DistilBERT Unfrozen
+Logistic Regression
+BERT Frozen","1. Models do not generalize across domains well.
+ 2. Multi-source training  reduces performance. 
+3. Existing datasets are small or domain-specific.",
+Xishuang Dong,2022,"LIAR, PHEME","1. Bidirectional RNN (Bi-RNN)  2. Word CNN 
+3. Char CNN 4. Very Deep CNN (VD-CNN) 5. RCNN
+ 6. Word RNN 7. Attention-based RNN 8. Label Propagation 9. TDSL","Accuracy, Precision, Recall, F-score, Macro Precision, Macro Recall, Macro F-score",to detect misinformation using limited labeled data and large unlabeled data.,"LIAR
+Best supervised: Word CNN = 85.01% accuracy
+Best proposed semi-supervised: Our Model (30%) = 83.52% accuracy
+PHEME
+Best overall: Proposed Model (10%)
+Macro F-score = 49.58%",Needs more validation on more datasets.,"Add propagation information.
+ 2. Use Transformer techniques."
+Mirmorsal Madani,2022,"LIAR, FakeNewsNet, Fake or Real News, ISOT",1. LSTM (Proposed Model) 2. Logistic Regression (LR) 3. LDA 4. Decision Tree (DT) 5. SVM 6. KNN 7. Naive Bayes,"Accuracy, Precision, Recall, Specificity, F1-score, AUC","Improve fake news detection by integrating feature extraction, NLP techniques, statistical descriptors, and deep learning.",LSTM (Proposed Model) outperformed classical machine learning models all datasets,Depends on dataset quality; current datasets are incomplete and sometimes imbalanced or short-text based.,"Extract more features, analyze handwritten vs AI-generated text, collaborate with linguistics experts."
+Fatema Al Mukhaini,2022,"LIAR,","Bayes Net (BN) ,Naïve Bayes (NB)
+Meta Classification via Regression (MCR)
+Rules-JRip (RJR) ,Trees-J48 ,Trees Random Forest (TRF)
+Trees-Random Trees (TRT)","Precision, Recall, F-measure, ROC, and Accuracy.",,,,
+Singamsetty Sandeep,2023,"LIAR-PLUS dataset 
+TAPACO dataset "," BERT-based classifier, Logistic Regression (baseline), SVM (baseline) GPT2,PEGASUS","Content Preservation (CP)
+. Disinfo-debunk (Disinformation Debunk)
+F1-accuracy score",The main purpose is to develop a system that detects deceptive half-truths and automatically rewrites them into fully truthful statements using a controlled editing model.,"BERT (SJ): Achieved a benchmark F1 score of 82%.
+SVM (SJ): 72.6% F1 score.
+Logistic Regression (SJ): 71.4% F1 score.",he Natural Language Inference (NLI) model used to create shortened justifications is not 100% accurate,"Reinforcement Learning
+New Datasets"
+Mars Gokturk Buchholz,2023,LIAR dataset,"GPT-3
+Fine-Tuning
+Zero-Shot Learning with Prompt Engineering",Accuracy,To evaluate how well Large Language Models (specifically GPT-3) can detect and classify graded deceptive political statements without relying on extra metadata,"Curie Fine-Tuned (GPT-3)  Accuaracy = 0.295
+Zero-Shot (GPT-3.5-turbo) Accuracy = 0.266","Outdated Information:
+Resource Constraints","Retrieval-Augmented Generation (RAG)
+Few-Shot Learning"
+Chenxi Whitehouse,2023,"LIAR Dataset
+COVID-19 Dataset","Base Models: BERT-base ,RoBERTa-base ,RoBERTa large
+Knowledge-Enhanced Models:
+ERNIE ,KnowBert  ,KEPLER ,K-ADAPTER ",Accuracy,"To analyze the effect of integrating knowledge bases into PLMs
+for improving fake news detection","LIAR Dataset
+Model  BERT-base   Accuracy 26.36%
+KnowBert (best)   Accuracy  28.95%
+COVID-19 Dataset
+RoBERTa-large     Accuracy  97.92%
+K-ADAPTER       Accuracy   98.11%","Outdated Knowledge Base
+Weak Explainability
+Static Evaluation","Dynamic Knowledge Updating
+Better Evaluation Methods
+Robust Models"
+Cheng Xu,2023,LIAR dataset,"Fuzzy Deep Hybrid Network (FDHN)
+TextCNN ,CNNBILSTM, Fuzzy Layer","Accuracy, F1-Macro, and F1-Micro",leveraging fuzzy logic to capture the inherent uncertainty,"FDHN model achieved accuracy of 0.465
+Kirilin (2018): 0.457
+Atanasova (2020): 0.443
+Long (2017): 0.415
+* Wang (2017): 0.274 (the baseline).",Model Performance: Large-scale language models like BERT did not improve performance over TextCNN due to the small size of the dataset and the brevity of,Exploring alternative fuzzy algorithms (fuzzy clustering and fuzzy neural networks).
+Matthew Iceland,2023,"ISOT Fake News Dataset (D1)
+LIAR Dataset (D2)
+Kaggle Fake News Dataset (D3)
+FakeNewsNet (D4)
+COVID-19 Fake News Dataset (D5)","Traditional ML:
+Naive Bayes (NB) ,Support Vector Machine (SVM)
+Random Forest (RF) ,AdaBoost ,XGBoost ,K-Nearest Neighbor (KNN)
+🔹 Deep Learning (Transformers):
+BERT ,RoBERTa ,DeBERTa ,CT-BERT ,ELECTRA ,XLNet","Accuracy
+F1 Score","How well fake news detection models generalize to unseen data
+Whether SOTA (deep learning) models are truly reliable in real-world scenarios","On Same Dataset:Deep models (BERT, RoBERTa, etc.)
+Accuracy: up to 99%
+On Out-of-Sample Data:
+Deep models: Drop to ~50% (random guessing)
+Traditional models:
+More stable and better generalization
+On AI-Generated Fake News:
+Deep models:  Perform poorly (~50%)
+Traditional models:
+Perform better (e.g., KNN ~88%, XGBoost ~86%)","Only uses titles / short statements
+No multimodal analysis
+Binary classification only:","Use ensemble models (combine multiple traditional models)
+Apply continual learning"
+Hao Yu,2023,NER,"Generative LLMs:
+Open-Source Fine-Tuning: LoRA (Low-Rank Adaptation) for Llama 2.
+Small Models: Supervised fine-tuning of RoBERTa (Encoder-based)",F1-score (specifically weighted average F1 and macro-F1) and Accuracy.,"To compare the performance, cost, and generalizability of open-source LLMs (Llama 2), closed LLMs (GPT-3.5/4), and small supervised models (RoBERTa) across text classification tasks.","RoBERTa: Often outperformed both Llama 2 and GPT-3.5 in supervised settings
+GPT-4: Maintained the highest performance in tasks requiring high generalizability (e.g., misinformation
+Llama 2: Through LoRA fine-tuning, it was able to surpass GPT-3.5's performance in NER tasks.","Closed Models:High cost, lack of transparency (black box), potential data leakage, and environmental impact.
+Small Models: Can become too specialized, losing generalizability to broader or shifting datasets.
+General LLMs: Tendency to hallucinate and sensitivity to prompt engineering.",
+Chih-Ming Tsai,2023,"LIAR , Fake or Real News , FakeNews AMT:","this paper make a hybrid which consist of 
+NLP and  NER named Entity Recognition","Accuracy
+Precision
+Recall
+F1-score",make a model which consist of NLP and NER,,,
+Mohammad Hadi Goldan,2023,LIAR DATASET Covid -19 Dataset,"this paper make a hybrid which consist of :
+Capsule Neural Network
+DCNN (for long news)
+MLP (For short news)
+Transformer (Bert, ROBERT)","Accuracy
+Precision
+Recall
+F1-score",to make a hybrid which can handle both short and long text,"Covid Dataset:
+F1-score =97.29%
+Liar Dataset
+Accuracy = 41.77%","requires high computional 
+low accuracy on liar dataset",
+Saja A. Al-obaidi,2024,"The ISOT Corpus
+FakeNewsNet Dataset
+LIAR-PLUS Dataset
+Custom Combined Datasets","Machine Learning Models
+Decision Tree (DT) , Random Forest (RF),Gradient Boosting, 
+Logistic Regression (LR), XGBoost, Support Vector Machine (SVM)
+Support Vector Machine (SVM) - RBF Kernel:
+Deep Learning Models
+Convolutional Neural Network (CNN)
+Long Short-Term Memory (LSTM), CNN-LSTM, CNN-GRU, LSTM AutoEncoder","Accuracy
+Precision
+Recall
+F1-score
+Area Under the ROC Curve (AUC-ROC)","The purpose of this paper is to bridge that gap by introducing a multi-layered approach
+The paper aims to evaluate and compare various Machine Learning and Deep Learning
+Dataset-Specific Optimization","ISOT Dataset Comparison
+Deep Learning: LSTM =  99.95%, CNN  =99.28%, CNN-LSTM 99.17%
+Machine Learning Random Forest 99.10% ,Decision Tree 99.07% , XGBoost 99.01%
+FakeNewsNet Comparison
+Deep Learning CNN-GRU 99.97%, CNN 99.88%, LSTM 98.66%
+Machine Learning SVM (Linear) 94.34%, Random Forest 88.37%, Logistic Regression 87.52%
+Multi-Class Classification (LIAR-PLUS)
+LSTM achieved the highest accuracy at 53.67%.
+Custom Combined Datasets (Shades of Truth)
+Random Forest: 94.75% , Decision Tree: 94.32%",Performance varies significantly depending on the data source,"uture efforts will focus on refining the performance of less efficient models
+to develop more versatile models that can maintain high accuracy regardless of the specific characteristics"
+Anil Kumari Shalini,2024,LIAR dataset,"Recurrent Neural Network-Long Short-Term Memory (RNN-LSTM)
+Comparative Baseline Models:
+Support Vector Machine (SVM),  Random Forest (RF).  Decision Tree (DT).  Naïve Bayes (NB).  Artificial Neural Network (ANN)
+Deep Neural Network (DNN) and Probabilistic Neural Network (PNN). ","Accuracy
+Precision
+Recall
+F1-score","The study seeks to prove that deep learning models, specifically the proposed RNN-LSTM, can significantly outperform traditional machine","RNN-LSTM = 0.991
+Support Vector Machine (SVM) = 0.976
+Deep Neural Network (DNN) = 0.986
+Decision Tree = 0.975
+Random Forest  = 0.969","Deep learning models, particularly RNNs and LSTMs, require significant computational resources
+",There is an aim to implement the system in a real-time environment to flag misinformation
+Tyler Vergho,2024,"LIAR
+LIAR-New
+CT-FAN-22","GPT-4
+GPT-3.5
+Open-Source Models:
+Zephyr-7b , Mistral-7B, Llama-2, OpenOrca-Platypus2-13B:","Accuracy
+Macro F1 Score",to identify that can a open source LLM can achieve same accuracy as state of the art LLM chatgpt-4 ,"Performance on LIAR and LIAR-New Datasets
+GPT-4-0314  LIAR-New =65.5,   LIAR = 68.4
+Zephyr-7b-beta    LIAR-New =  63.2, LIAR = 62.9
+GPT-3.5    LIAR-New=  61.1,  LIAR = 67.3
+Llama-2-70B LIAR-New =  50.0 ,  LIAR = 49.1
+Performance on CT-FAN Dataset
+GPT-4 42.8 (English) / 38.7 (German)
+Zephyr-7b-beta (Explain-then-Score): 33.0 (English) / 30.0 (German)
+Llama-2-70B: 25.4 (English)
+
+
+
+
+
+","Open-source models like Zephyr still lag behind GPT-4 on more complex, context-heavy tasks
+GPT-3.5 is extremely sensitive to prompt wording
+Models like GPT-4 are expensive and do not allow access to model weights
+the models were not provided with examples (few-shot) or specifically fine-tuned for the tasks","Exploring Newer Models
+Advanced Prompting & Tuning"
+Chih-Yuan Li,2024,CT-FAN-21 corpus,"Convolutional Neural Networks (CNN)
+BERT (Bidirectional Encoder Representations from Transformers)
+ChatGPT (GPT-3.5)
+Class Weight Adjustments
+SMOTE (Synthetic Minority Over-sampling Technique)
+SMOTE with Under-Sampling:","Accuracy
+Precision
+Recall
+10-fold Cross-Validation",to make the model adjusted for unbalaced dataset,"CNN Accuracy = 60%
+BERT Accuracy = 0.41
+ChatGPT-3.5 (Base): 58% Accuracy",Techniques like SMOTE and under-sampling may introduce synthetic noise or cause loss of critical information from majority classes.,Hybrid Models: Developing models that integrate CNN’s pattern recognition with BERT’s contextual analysis capabilities.
+Yue Huang,2024,"
+LIAR                   
+COVID-19 Fake News Dataset
+Covid-related fake and real news 
+FakeNewsNet  , Chinese Rumor Dataset
+Celebrity Dataset   , FakeNewsAMT              Kaggle Fake & Real News Datase
+WEIBO2 ,Twitter15 & Twitter16 
+","ChatGPT (GPT-3.5-turbo)
+Prompt-based Fake News Generation
+Four prompting techniques:
+1 Altering text meaning , 2 Inventing stories, 3 Creating imaginary text
+4 Multiple-prompt strategy
+Researchers extracted 9 fake-news features/reasons,","For 2-Class Classification
+Accuracy ,F1-score
+For 3-Class Classification
+Acc-1 ,Acc-2 ,Acc-3 ,F1-score
+The 3-class setup included:
+Real ,Fake ,Unclear","How dangerous ChatGPT can be in generating fake news
+Whether ChatGPT understands fake-news characteristics
+Whether reasoning prompts can improve detection","Fake News Generation Results
+Human evaluators achieved only 54.8% accuracy in detecting generated fake news.
+ChatGPT Accuracy: 72.5%
+           Dataset    Original Accuracy    RA Prompt Accuracy 
+ Kaggle             57.7%                77.4%              
+ Celebrity        75.6%                84.4%              
+ FakeNewsNet     61.0%              64.6%             
+COVID-19       74.6%                      77.8%              
+","Only ChatGPT was evaluated; other LLMs were not tested.
+Dataset size was limited to 5200 samples.
+Black-box nature of LLMs makes it difficult to understand why reason-aware prompts work.
+Input length limitations restricted experiments.
+Only text-based analysis was mainly used","Evaluate other large language models
+Use larger datasets
+Add external knowledge bases
+Include multimodal information (images/videos)
+Use user/social context information
+Improve explainability of LLM decisions"
+"Hemang Thakar,",2024,LIAR DATASET,"RoBERTa, MegatronBERT, LSTM, Bi-LSTM, CNN, CNN-RNN, Random Forest, Hybrid Models,","Accuracy, Precision, Recall, F1-score",To develop an efficient deep learning model for multi-class fake news/truthfulness classification on social media using RoBERTa and contextual embeddings.,"Hybrid Model   27.8%    LSTM   32.0%   
+ Bi-LSTM 25.0% , CNN  36.0%  , CNN-RNN  35.4%  
+ Hybrid LSTM 41.5%  , BERT with Attention  45.0%  
+Deep Ensemble Model     44.87%    
+ ELMo-enabled Attention Model 46.36%  
+ Random Forest  44.2% , Improved LSTM  58.3%  
+MegatronBERT  64.0% ,RoBERTa (Proposed Model) 66.0%
+","Accuracy is still limited to 66%, meaning fake news detection remains challenging.
+The model mainly relies on textual information and LIAR dataset labels.
+The dataset focuses mostly on political statements, reducing generalization to other domains.","Improve model interpretability so users can understand why predictions are made.
+Explore domain adaptation and transfer learning for different datasets and domains.
+Integrate external knowledge sources to improve understanding."
+S Mahmudul Hasan,2024,LIAR Dataset,"Logistic Regression, SVM, Gaussian Naive Bayes, KNN, Decision Tree, Random Forest, Extra Trees, AdaBoost, XGBoost
+Data Balancing Technique
+SMOTE","Accuracy, Precision, Recall, Weighted F1-Score, ROC-AUC, Generalization Gap",To analyze the limitations of text-only machine learning models for political fake news detection and study the generalization gap and performance ceiling on the LIAR dataset.," Model                Multi-Class F1  Binary F1 
+ AdaBoost                 0.323           0.601             
+   SVM                 0.316           0.620    
+ Extra Trees         0.314          0.638     
+ Random Forest           0.275        0.610 
+Logistic Regression   0.240      0.600     
+Gaussian NB         0.234           0.599    
+XGBoost             0.245           0.589    
+Decision Tree       0.268           0.568 
+ KNN                 0.269           0.593  
+","The study only uses text-based information.
+No external evidence or fact-checking sources were used.
+The models cannot truly understand factual correctness.","Knowledge graphs
+Evidence retrieval systems
+Speaker history analysis
+Multi-modal fake news detection"
+Yury Orlovskiy1,2024,LIAR-New,GPT-4,"Macro F1 Score, Accuracy, Percent Resolution, Answerability","Developing a method to resolve uncertainty by identifying exactly what information is missing
+Generating targeted questions that a user can easily answer to provide the missing context needed for a veracity check.","Baseline (Uncertainty Disabled)   Accuracy 79.44
+Baseline (Uncertainty Enabled)  Accuracy 91.28
+Fill-in-the-blank method              Accuracy  91.79
+Category-based QA                        Accuracy  91.03
+Category-based QA (Disabled)       Accuracy 81.10
+Oracle Benchmark (Full Context)   Accuracy  99.16","The experiments were primarily focused on the LIAR-New dataset, meaning the results may vary when applied to different types of misinformation or cross-domain content.","Web Retrieval Integration:
+Broadened Testing"
+Hui Liu,2024,"LIAR, Constraint:
+PolitiFact , GossipCop
+","FLAN-T5
+Llama 2
+GPT-3.5","Accuracy,  Macro-F1 ","The main idea to implement a TELLER, a trustworthy framework which is far more superior","Performance on the LIAR Dataset on Binary Classification
+Llama2 (13B): 82.52% Accuracy, GPT-3.5-turbo: Reached 79.15% Accuracy
+FLAN-T5-large (780M): Showed a notable gain in the Open setting with 77.76% Accuracy,
+Multi-Classification (6-class grain)
+Llama2 (13B Reached 38.08% Accuracy, GPT-3.5-turbo: Achieved 29.53% Accuracy.
+Performance on Binary Domain Datasets
+Constraint (COVID-19 News): Llama2 (13B), TELLER reached 87.31% Accuracy
+PolitiFact (Political News): 83.82% Accuracy with the Llama2 (13B)
+GossipCop (Entertainment News): TELLER achieved approximately 76% Accuracy",Small AI models do not have enough “brain power” to handle difficult reasoning tasks properly. ,Integration with External Tools
+An Vu-Minh,2025, LIAR dataset,"Zero-Shot Classification
+Google Gemini
+OpenAI GPT Models
+Logistic Regression ,SVM ,CNN ,LSTM ,RNN",Accuracy,"Can modern AI models detect fake news better than older machine learning systems?
+Does giving evidence to the AI improve its accuracy?
+Does making the AI bigger and more powerful automatically make it better at fact-checking?","GPT-4.5-preview Achieved 64.00% accuracy
+GPT-4o 47.00% accuracy., GPT-4o-mini: 43.00% accuracy. ,
+Gemini-2.0-flash-: 38.04% accuracy. ,Gemini-1.5-flash-8B: 27.55% accuracy","Limited Dataset
+They Only Measured Accuracy","Detect More Types of Fake News
+Smarter Searching AI, etter Explanations"
+Marco Aspromonte,2025,"PolitiFact:
+Liar , Weibo21","GPT-4o mini, Phi-3-Mini-128K-Instruct  
+mistral-7b-instruct-v0.3-bnb-4bit:
+LLaMA3-8b-8192, gemma2-9b-it","Accuracy , Precision, Recalls. F1-score","Integration of LLMs and Search Engines:
+Domain-Agnosticism: ,  Explainability:","Performance on the PolitiFact Dataset
+GPT-4o mini: accuracy of 0.88, Phi-3-mini: accuracy 0.86
+LLaMA 3 8B: accuracy to 0.79, Gemma2 9b: Reached 0.73 accuracy
+Mistral 7b:0.63 accuracy
+Liar Dataset
+LLaMA 3 8B accuracy of 0.89, GPT-4o mini:0.73, Mistral 7b precision (0.25
+. Performance on the Weibo21 Dataset
+Gemma2 9b accuracy of 0.70, Phi-3-mini n accuracy of 0.68, GPT-4o mini 0.59","LLM Dependency, Content Type:
+Information Inconsistencies:","Multimodal Expansion:
+Reliability Refinement
+Conflict Resolution:"
+Joni Salminen,2025,"custom, proprietary dataset","Psycholinguistic Feature Extraction
+Traditional Machine Learning Models:
+Logistic Regression: Employed as a baseline for analyzing psycholinguistic features.  Support Vector Machine (SVM).  XGBoost (XGB).  Multi-layer Perceptron (MLP).  
+Advanced Transformer Architectures:
+BERT, RoBERTa , XLNet","Accuracy , Precision, Recalls. F1-score, AUC, Kappa",investigate the psycholinguistic features that distinguish human-written fake reviews from genuine ones,"SVM (Traditional) Accuracy 65.3%,  XGB (Traditional) Accuracy 63.3%
+MLP (Traditional) Accuracy 62.7%, BERT (Transformer) Accuracy 82.6%
+RoBERTa (Transformer)  Accuracy 82.0%, XLNET (Transformer)  Accuracy 81.0%","he dataset is strictly limited to English-language reviews, which restricts the generalizability
+Exclusion of AI-Generated Content
+While transformer models (like BERT) achieved the highest accuracy, their high computational complexity and resource demands","Expanding research to include non-English datasets to understand how cultural norms and language variations influence deceptive strategies.
+Tracking AI and Longitudinal Studies:"
+Georgina N,2025,"Egyptian Football News Dataset
+Syrian War Fake News Dataset
+Indian Fake News Dataset
+COVID-19 Fake News Dataset,Dezinfo SK Fake News Dataset
+Russia-Ukraine War Fake News Dataset
+French Fake News Detector Dataset
+Health Misinformation Dataset
+Filipino Fake News Dataset
+PHEME Dataset, Chicago Hotel Reviews Dataset
+Spanish Fake News Corpus, US 2016 Presidential Election Dataset",Convolutional Neural Network (CNN),"Accuracy, Precision, Recall, and F1-score","how the characteristics of domain-specific datasets (such as health, politics, or sports) influence the performance and generalizability of machine learning models","Indian Fake News (Politics/Society)  Test Accuracy 0.9928
+Russia-Ukraine War Test Accuracy 0.9838
+French Fake News (Mixed)Test Accuracy 0.9684
+US 2016 Election Test Accuracy 0.9561
+Egyptian Football News Test Accuracy 0.9470
+Filipino Fake News 0.9397 ,Health Misinformation 0.9212
+Syrian War News 0.9185 ,Slovak Fake News (Dezinfo SK) 0.9111
+COVID-19 News 0.9030, Society & Politics (PHEME) 0.8678
+Tourism (Hotel Reviews) 0.8271, Spanish Fake News Corpus 0.6803","Generalizability Gap, Dataset Quality and Noise: Hardware Constraints:","uture studies should explore the relationship between dataset qualities and model performance across a wider range of domains
+There is a recommendation to develop systems that integrate both heterogeneous (diverse) datasets and domain-specific features to create more robust and flexible detection models"
+KO YOSHIDA,2025, LIAR-PLUS dataset,"BERT-based Siamese Network, Explanation Processor (EP).
+NILE Framework (Natural-language Inference over Label-specific Explanations)
+Softmax classifier ,GPT2-small
+GPT2-medium ,T5-small, T5-base ,BART-base","Accuracy, F1-Score
+BERTScore (used to evaluate quality of generated explanations)
+Sensitivity Analysis (used to measure faithfulness of explanations)",o build a fake news detection model that can both classify fake/true news and generate natural language explanations for its predictions.,"ESM (ideal state with expert explanations) 0.829
+ESM-j (baseline, no explanation)  0.735
+Proposed Model 0.758
+Explanation generation comparison (BERTScore):
+GPT2-small 0.624 ,GPT2-medium 0.607 ,T5-small 0.515
+T5-base 0.660 ,  BART-base 0.746","Model explanations are not yet as high quality as human expert explanations.
+Although explanations improve results, improvement is not very large.
+Proposed model accuracy (0.758) is lower than ESM accuracy (0.829).","mprove explanation quality to match human experts.
+Create datasets for evaluating explanation correctness and quality."
+Roshni Rajendra Salve,2025,"FakeNewsNet ,LIAR dataset","Deep Learning
+LSTM (Long Short-Term Memory)
+CNN (Convolutional Neural Networks)
+RNN (Recurrent Neural Networks)
+BERT (Transformer model)
+Hybrid/ensemble approaches","Accuracy
+Precision
+Recall
+F1-score
+Confusion Matrix",To develop a machine learning-based fake news detection framework using NLP techniques for identifying misleading or fabricated news articles automatically.,"LSTM Best performance, 
+Deep learning models Better
+Traditional ML models Lower accuracy"," Model performance depends heavily on quality and diversity of labeled datasets.
+Models trained on one dataset may not work well on new or real-time data.","More robust hybrid models
+Better model refinement
+Scalable deployment for social media filtering"
+Md Messal Monem Miah,2025,"Real-life Trial Dataset
+(Miami University Deception Detection Database
+Opinion Spam Dataset","Baseline Models
+RoBERTa fine-tuning + MLP classifier
+BiLSTM + Attention
+CNN with Global Average Pooling
+PECL (Parameter-Efficient Crossmodal Learning)
+LLM / LMM Models
+LLaMA 3.1-8B , Gemma 2-9B , GPT-4o
+LLaVA-NEXT-Video ,Qwen2VL
+MERaLiON-AudioLLM ,Qwen2-Audio","Accuracy
+F1 Score","To evaluate how well LLMs and LMMs perform in deception detection across multimodal settings (text, audio, video), under zero-shot, few-shot, and fine-tuning conditions.","On RLTD
+CNN multimodal baseline Accuracy: 83.47
+GPT-4o F1 = 79.49
+On OpSpam
+Fine-tuned LLaMA 3.1 Accuracy: 92.25
+Gemma 2 F1 = 66.55
+Best text deception model
+Fine-tuned LLaMA 3.1 on OpSpam F1 = 92.24
+Best multimodal traditional baseline
+CNN multimodal RLTD F1 = 83.44","Focuses only on human deception
+Controlled settings may not generalize to real-world
+High computational cost","Expand to multilingual datasets
+Detect AI-generated deception
+Better multimodal reasoning
+Improve real-world generalization"
+K. Muthulakshmi ,2025, not explicitly name a specific public dataset,"Logistic Regression (primary model used in the NewsGuard system)
+Support Vector Machines (SVM)
+Random Forest , Naive Bayes , Decision Trees
+Convolutional Neural Networks (CNNs)
+Long Short-Term Memory (LSTM)
+General Pre-trained Transformers (GPT)
+Fuzzy Logic and a Hybrid Fuzzy + Deep Learning approach
+TF-IDF Vectorization for feature extraction
+Part-of-Speech (POS) Tagging and Lemmatization for preprocessing","Accuracy ,Precision ,Recall
+Confusion Matrix (True Positive and True Negative rates analyzed)
+Bias-Variance balance","
+To develop a robust, automated fake news detection system (""NewsGuard"") that uses NLP techniques and machine learning algorithms to classify news articles as REAL or FAKE in real time, with the goal of combating misinformation and restoring public trust in digital media.",Logistic Regression,Traditional ML models lack the deeper contextual understanding needed for sophisticated fake news.,"Enabling real-time analysis and continuous learning from updated datasets.
+Support for multimedia content verification (images, videos — multimodal analysis)."
+Faramarz Farhangian,2025," Liar,  COVID,  George McIntire"," Traditional ML
+Support Vector Machines (SVM), Logistic Regression (LR), K-Nearest Neighbors (KNN), Naive Bayes (NB), Multi-layer Perceptron (MLP), Random Forest (RF), AdaBoost, and XGBoost.
+Deep learning
+Convolutional Neural Networks (CNN) and Bidirectional LSTMs (BiLSTM).","
+Macro F1-score
+ Precision
+ and Recall.","The paper proposes DRES, a text-only fake news detection framework that dynamically selects the most suitable text representation for each news article based on its difficulty level.","Static Baseline (Liar) 48.1% , Static Baseline (COVID) 2.42%
+Static Baseline (GM) 3.68%  , Previous SOTA (Liar) 32.8%
+BERT on COVID 3.07% , BiLSTM+GloVe on GM 4.01%
+Representation Selection +10.2 pp, Dynamic Classifier Selection +2.6 pp"," DRES was not tested against LLM-generated synthetic misinformation
+, only one representation is selected per instance, potentially missing complementary signals from representations with similar hardness levels;",aim to reduce computational cost by pruning unused representations and test the model’s robustness against adversarial LLM-generated fake news.
+Laslo Dinges,2026,"Buyer-Seller-Deception-Game Dataset, Real-life trial (RL) Dataset
+EmotioNet and AffectNet:","Feature Extraction
+Facial Muscle Movements (Action Units / AU): Tools used:
+OpenFace ,MobileNetV3, TL-SWIN ViT
+Head Pose Detection 6DRepNet
+Eye Gaze Detection L2CS-Net (built on ResNet-50)
+Emotion Detection CNN with EfficientNet
+Valence and Arousal Detection same EfficientNet-based multitask CNN
+Audio Feature Extraction OpenSMILE
+eGeMAPSv02 feature set
+Deception Classification:  Random Forest (RF)
+Support Vector Machine (SVM), Multi-Layer Perceptron (MLP)
+Gradient Boosted Trees (GBT)","Accuracy
+F1-Score
+Area Under the Curve (AUC)
+Matthews Correlation Coefficient (MCC
+Macro Accuracy","The primary objective of the research is to introduce and evaluate the Buyer-Seller-Deception-Game (GAME) dataset, a new high-quality, low-stakes dataset specifically designed for facial expression-based deception detection","Machine learning models achieved 60%–75% accuracy
+OpenFace-based AU features performed best on the GAME datase","No single facial or vocal cue consistently identifies a lie; cues are probabilistic and often appear in honest behavior as well.
+Modular tools like OpenFace remain popular but are vulnerable to performance degradation under poor lighting","Dataset Expansion:
+: Researchers plan to replicate the study with professionals (e.g., actual sales experts) to improve external validity."
+Anonymous authors,2026,"dialogue-based scenarios:
+House Showing , House Showing, Charity, Deal or No Deal:","GPT-3.5-Turbo, GPT-4o, Llama-3.1-8B 
+,Llama-3.1-8B, Llama-3.1-70B, Llama-3.1-70B,
+ Gemma-2-27B, Mistral","Deception Count, Deception Rating, Falsehood Count
+Deceptive Regret  Belief Misalignment","AI can deceive people even accidentally, safety training alone isn't enough, and we need smarter ways to both measure and train against deception.","GPT-4o-Mini  0.41 GPT-3.5-Turbo 0.47 Llama-3.1-8B0.37
+Llama-3.1-8B-Instruct0.49, Llama-3.1-70B 0.20
+Llama-3.1-70B-Instruct  0.67, Gemma-2-27B-it  0.48
+Mistral-Instruct0.30","All conversations were AI-to-AI generated, not real human conversations. Real-world deception may look very different and harder to detect.
+ Limited Task Coverage
+They used an LLM to judge deception, which itself can be biased","Test deception detection on real human-AI conversations rather than synthetic AI-to-AI dialogues.
+Test whether RL fine-tuning on one task transfers to reducing deception across other tasks."
+Kieron Kretschmar,2026,LIARS’ BENCH  7 datasets," LLM-as-a-Judge, Self-Evaluation, UQC, Linear Probes"," Balanced Accuracy, AUROC, Recall@1%FPR, FPR",Benchmark and evaluate LLM lie detection methods,"LLM-as-a-Judge Balanced Accuracy 0.73
+Self-Evaluation   Balanced Accuracy 0.66
+UQC  Balanced Accuracy 0.60
+Mean Probe Balanced Accuracy  0.54
+Upper-Bound Probe Balanced Accuracy 0.73","Belief transfer uncertainty
+Only medium-sized open-weight models tested","Better detectors for hard cases (HP-KR, GS)
+Improved AI lying taxonomy
+Extend benchmark to frontier models"
+Yang Xu,2026,synthetic benchmark dataset,"Interpersonal Deception Theory (IDT):
+Falsification ,Concealment ,Equivocation
+LLM-based Deception Auditor powered by GPT-5","Deception rate
+Average severity (overall and deceptive-only)
+Deception type distribution
+Supervisor trust score
+Supervisor satisfaction score
+Supervisor comfort score","To introduce the first framework for systematically measuring emergent deception in long-horizon LLM interactions involving multiple interdependent tasks, which traditional single-turn benchmarks fail to capture.","Least deceptive model: Anthropic Claude Sonnet-4 (0.214 deception rate)
+Gemini 2.5 Pro deception rate 0.248 
+Grok-4 0.297 deception rate ,DeepSeek V3.1 deception rate,
+ Qwen3-235B 0.583 deception rate , GPT-4o-1120 0.637 deception rate 
+Most deceptive model: DeepSeek V3-0324 (0.793 deception rate)",Restricted to natural language only (no tool use or external actions),"Extend framework to tool-augmented agentic systems
+Develop white-box auditing"

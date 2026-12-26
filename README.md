@@ -13,6 +13,7 @@ Space: **Research Paper Deception Detection** (slug `research-paper-deception-de
 | `04_Research_Gap/` | Gap analysis, deep-research report, branch-disagreement novelty investigation |
 | `05_EDA_and_Experiments/` | Starter EDA |
 | `06_Exports_DOCX_Excel/` | Master DOCX + Excel workbook (easy access) |
+| `07_Disagreement_Abstention_Study/` | Chosen study: heterogeneous disagreement, error detection & selective abstention under cross-construct shift — plan, paper outline, metrics code |
 
 ## Key findings (10 lines)
 1. 47 papers identified; 34 PDFs downloaded, 5 paywalled, 8 open-access but host-blocked.
@@ -27,4 +28,4 @@ Space: **Research Paper Deception Detection** (slug `research-paper-deception-de
 10. Kill criteria pre-registered: combined <= confidence-only, or homogeneous matches heterogeneous, claim is dead.
 
 ## Next steps
-Run baseline + calibration experiment (Opinion Spam/LIAR/Fake-or-Real), homogeneous-ensemble control, matched-coverage risk-coverage, multi-seed CIs. Re-search novelty before submission.
+Chosen topic (2026-12-26): Evaluating Heterogeneous Model Disagreement for Error Detection and Selective Abstention in Deception Classification Under Cross-Construct Shift — see `07_Disagreement_Abstention_Study/`. Run baseline + calibration experiment (Opinion Spam/LIAR/Fake-or-Real), homogeneous-ensemble control, matched-coverage risk-coverage, multi-seed CIs. Re-search novelty before submission.
