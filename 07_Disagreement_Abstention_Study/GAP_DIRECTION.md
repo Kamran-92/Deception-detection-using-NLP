@@ -125,3 +125,49 @@ analysis. A clean null still answers the research question.
 - Cross-model disagreement for UQ, ICLR 2026 (OpenReview)
 - Panda & Levitan, cross-domain deception performance gap; UniDecor, arXiv:2306.02827
 - Full prior investigation: `04_Research_Gap/branch-disagreement-novelty.md` (18-paper table)
+
+## 8. Update 2026-12-26 — Google Scholar + this week/month check
+
+Searched directly on Google Scholar (2026-12-26, "Since 2026" filter, relevance + sort-by-date;
+Scholar shows year only, so December publication could not be confirmed for its top items)
+and on the web/arXiv for December 2026. This is **beyond** Rohit's 47-paper CSV.
+
+### Google Scholar results
+- `heterogeneous model disagreement selective abstention deception classification`:
+  ~692 results since 2026 (~7,580 unfiltered). Top items are adjacent, not on-topic:
+  DAUNT (ensemble disagreement, fraud), Heterogeneity-aware selective prediction
+  (Jiao et al. 2026), Learning to Defer (LLM safety). None is deception classification.
+- `"selective abstention" deception detection`: ~125 since 2026; top results are general
+  selective-prediction theory/LLM abstention, not deception detection.
+- `"model disagreement" "error detection" deception OR fake news`: only **3 results since
+  2025** (~13 unfiltered), none on-topic (closest: disagreement for AI-generated code errors).
+- `branch disagreement psycholinguistic transformer deception`: ~48 since 2026. Closest:
+  DeBERTa + psycholinguistic features for impression-management responding; multimodal
+  ensemble fake-news (Sci Rep 2026); MMFFM fake-review fusion retaining disagreement cases;
+  multi-view nutrition misinformation (psycholinguistic + transformer, majority voting,
+  not disagreement abstention).
+
+Conclusion from Scholar: **no clearly on-topic paper combining heterogeneous/branch
+disagreement with selective abstention specifically for deception classification**
+appeared in top results. The gap in §3 stands, as far as these searches can show.
+
+### New this week/month (adjacent upgrades that change our design)
+- **SPAR (arXiv:2612.39637, 23 Dec 2026):** heterogeneous peers decide accept/abstain for a
+  focal VLM; *structured* peer agreement (focal isolation vs peer ambiguity) beats scalar
+  mean disagreement on AURC, including under model-family + dataset shift.
+  → Design upgrade: record disagreement structure (which branch is isolated), not only a
+  single scalar score.
+- **Knowing When to Ask (arXiv:2612.31608, announced 22 Dec 2026):** multi-LLM disagreement
+  beat verbalized confidence at matched coverage (0.87 vs 0.80 at 80%), but the advantage
+  did **not** survive held-out threshold selection.
+  → Design lock: thresholds from source validation only; report threshold transfer honestly.
+- **Disagreeing for All the Wrong Reasons (arXiv:2611.37730, Nov 2026):** in simulations,
+  disagreement alone captured 13–65 points fewer errors than entropy at a 10% review budget.
+  → Design lock: entropy/MSP are strong baselines; disagreement must earn its place
+  incrementally (combined vs confidence-only), exactly as in §3–§4.
+- **Cross-Model Disagreement as a Label-Free Correctness Signal (arXiv:2603.25450, 2026):**
+  verifier-model surprise flags confident LLM errors (MMLU AUROC 0.75 vs entropy 0.59).
+  Adjacent mechanism evidence; not deception, not cross-construct.
+
+None of these closes our gap; all three December/November items make the experiment
+design stricter. Re-run this Scholar check before submission — the field is moving weekly.
