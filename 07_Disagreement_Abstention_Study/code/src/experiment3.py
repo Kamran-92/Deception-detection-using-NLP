@@ -47,7 +47,7 @@ def finetune_probs(model_name, train, valid, targets, seed, epochs=3, max_len=25
 
     model = AutoModelForSequenceClassification.from_pretrained(
         model_name, num_labels=2).to(device)
-    train_dl = DataLoader(DS(train), batch_size=16, shuffle=True)
+    train_dl = DataLoader(DS(train), batch_size=8, shuffle=True)  # 8GB GPU safe
     opt = torch.optim.AdamW(model.parameters(), lr=2e-5, weight_decay=0.01)
     sched = get_linear_schedule_with_warmup(opt, int(0.1 * len(train_dl) * epochs),
                                             len(train_dl) * epochs)

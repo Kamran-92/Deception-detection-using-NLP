@@ -33,5 +33,5 @@ Goal: add the smart friend (RoBERTa transformer) to the team and re-test.
 
 ## Notes
 - First run: 1 seed, 3 epochs, 3 constructs. Expect roughly 20–60 min on a T4 GPU.
-- If GPU memory is small (<8 GB), use `--model distilbert-base-uncased`.
+- RTX 2070 8 GB: RoBERTa-base fits with batch size 8 (already set) + mixed precision. Close games/Chrome GPU tabs before running.
 - Do not change seeds/splits — same protocol as Experiment 2, so results compare fairly.
