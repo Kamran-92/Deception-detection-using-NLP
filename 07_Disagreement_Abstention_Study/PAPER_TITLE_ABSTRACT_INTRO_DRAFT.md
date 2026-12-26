@@ -62,3 +62,40 @@ publicly available.
    3. Matched-coverage disagreement-vs-confidence evaluation with CIs.
    4. Threshold-transfer measurement; conditional-value finding.
 6. Roadmap sentence.
+
+## Professor's own pattern (Prof. Muzammil Khan, University of Swat)
+Verified own papers: "Predicting and Preventing Crime: A Crime Prediction
+Model Using San Francisco Crime Data by Classification Techniques"
+(Complexity 2022); "Student's Performance Prediction Model and Affecting
+Factors Using Classification Techniques" (Educ. Inf. Technol. 2022);
+"Proposing Sentiment Analysis Model Based on BERT and XLNet for Movie
+Reviews" (Multimedia Tools Appl. 2024); "News Recommendation
+Systems—Accomplishments, Challenges & Future Directions" (IEEE Access 2020).
+
+- Title: long (10–16 words), descriptive not clever; gerund opening
+  (Predicting/Proposing/Understanding) or task noun phrase; formula
+  [task/model] + using/based on + [technique] + for/in + [domain/data];
+  domain always explicit; method acronyms kept, no coined names.
+- Abstract: problem-first sentence → propose/develop model → named
+  algorithms + dataset → comparative results with headline numbers →
+  practical-benefit closing sentence.
+- Introduction: textbook definition of field/technique → importance/
+  applications → narrow to domain/dataset → gap → "main goal is to
+  propose…" No anecdote/question hook.
+
+## Title in professor's formula (recommended for submission to him)
+**Evaluating Heterogeneous Model Disagreement for Selective Abstention in
+Deception Classification Using Cross-Construct Evaluation Techniques**
+
+Shorter alternative in same formula:
+**Selective Abstention in Deception Classification Based on Heterogeneous
+Model Disagreement Under Cross-Construct Shift**
+
+## Abstract opening in his pattern
+"Deception classification is difficult when the type of deception changes;
+a model trained on fake reviews may fail on political statements or fake
+news while still answering confidently. This study proposes a selective
+abstention approach based on disagreement among heterogeneous models…"
+then named branches/datasets, headline results, benefit closing:
+"…can help moderation systems send uncertain cases for human verification
+instead of making confident wrong decisions."
