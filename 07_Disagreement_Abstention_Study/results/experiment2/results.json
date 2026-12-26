@@ -1,0 +1,3348 @@
+{
+  "seeds": [
+    42,
+    1,
+    7
+  ],
+  "cleaning": {
+    "LIAR": {
+      "train": {
+        "before": 10269,
+        "after": 10252,
+        "overlap_removed": 0,
+        "pos_rate": 0.438
+      },
+      "valid": {
+        "before": 1284,
+        "after": 1279,
+        "overlap_removed": 5,
+        "pos_rate": 0.478
+      },
+      "test": {
+        "before": 1283,
+        "after": 1279,
+        "overlap_removed": 4,
+        "pos_rate": 0.433
+      }
+    },
+    "OpSpam": {
+      "train": {
+        "after": 1117,
+        "pos_rate": 0.501
+      },
+      "valid": {
+        "after": 239,
+        "pos_rate": 0.502
+      },
+      "test": {
+        "after": 240,
+        "pos_rate": 0.5
+      },
+      "duplicates_removed": 4
+    },
+    "FakeOrReal": {
+      "train": {
+        "after": 4238,
+        "pos_rate": 0.506
+      },
+      "valid": {
+        "after": 908,
+        "pos_rate": 0.507
+      },
+      "test": {
+        "after": 909,
+        "pos_rate": 0.506
+      },
+      "duplicates_or_empty_removed": 241
+    }
+  },
+  "runs": [
+    {
+      "source": "LIAR",
+      "target": "LIAR",
+      "kind": "heterogeneous",
+      "seed": 42,
+      "n": 1279,
+      "accuracy": 0.6247,
+      "macro_f1": 0.5856,
+      "ece": 0.0508,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4476,
+          "aurc": 0.406,
+          "risk_at_80cov": 0.4014
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5535,
+          "aurc": 0.3462,
+          "risk_at_80cov": 0.377
+        },
+        "prob_std": {
+          "error_auroc": 0.4519,
+          "aurc": 0.4041,
+          "risk_at_80cov": 0.4004
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4521,
+          "aurc": 0.4036,
+          "risk_at_80cov": 0.4014
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4515,
+          "aurc": 0.4047,
+          "risk_at_80cov": 0.3975
+        },
+        "structured_spar": {
+          "error_auroc": 0.4243,
+          "aurc": 0.4311,
+          "risk_at_80cov": 0.4072
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.6209,
+          "aurc": 0.2801,
+          "risk_at_80cov": 0.3525
+        },
+        "entropy": {
+          "error_auroc": 0.6209,
+          "aurc": 0.2801,
+          "risk_at_80cov": 0.3525
+        },
+        "combined_stack": {
+          "error_auroc": 0.6252,
+          "aurc": 0.2768,
+          "risk_at_80cov": 0.3428
+        }
+      }
+    },
+    {
+      "source": "LIAR",
+      "target": "OpSpam",
+      "kind": "heterogeneous",
+      "seed": 42,
+      "n": 240,
+      "accuracy": 0.5292,
+      "macro_f1": 0.4812,
+      "ece": 0.0382,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4726,
+          "aurc": 0.4761,
+          "risk_at_80cov": 0.4844
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.4583,
+          "aurc": 0.5114,
+          "risk_at_80cov": 0.4844
+        },
+        "prob_std": {
+          "error_auroc": 0.4726,
+          "aurc": 0.4761,
+          "risk_at_80cov": 0.4844
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4762,
+          "aurc": 0.4728,
+          "risk_at_80cov": 0.4844
+        },
+        "focal_isolation": {
+          "error_auroc": 0.468,
+          "aurc": 0.478,
+          "risk_at_80cov": 0.4844
+        },
+        "structured_spar": {
+          "error_auroc": 0.5159,
+          "aurc": 0.4212,
+          "risk_at_80cov": 0.4896
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5239,
+          "aurc": 0.4575,
+          "risk_at_80cov": 0.4427
+        },
+        "entropy": {
+          "error_auroc": 0.5239,
+          "aurc": 0.4575,
+          "risk_at_80cov": 0.4427
+        },
+        "combined_stack": {
+          "error_auroc": 0.5436,
+          "aurc": 0.4435,
+          "risk_at_80cov": 0.4427
+        }
+      }
+    },
+    {
+      "source": "LIAR",
+      "target": "FakeOrReal",
+      "kind": "heterogeneous",
+      "seed": 42,
+      "n": 909,
+      "accuracy": 0.5391,
+      "macro_f1": 0.4588,
+      "ece": 0.0832,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.456,
+          "aurc": 0.4767,
+          "risk_at_80cov": 0.489
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5258,
+          "aurc": 0.4215,
+          "risk_at_80cov": 0.4492
+        },
+        "prob_std": {
+          "error_auroc": 0.4593,
+          "aurc": 0.4752,
+          "risk_at_80cov": 0.4863
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.46,
+          "aurc": 0.4743,
+          "risk_at_80cov": 0.4849
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4606,
+          "aurc": 0.4749,
+          "risk_at_80cov": 0.4821
+        },
+        "structured_spar": {
+          "error_auroc": 0.4384,
+          "aurc": 0.5026,
+          "risk_at_80cov": 0.4904
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5772,
+          "aurc": 0.3763,
+          "risk_at_80cov": 0.4547
+        },
+        "entropy": {
+          "error_auroc": 0.5772,
+          "aurc": 0.3763,
+          "risk_at_80cov": 0.4547
+        },
+        "combined_stack": {
+          "error_auroc": 0.592,
+          "aurc": 0.3689,
+          "risk_at_80cov": 0.4423
+        }
+      }
+    },
+    {
+      "source": "LIAR",
+      "target": "LIAR",
+      "kind": "homogeneous",
+      "seed": 42,
+      "n": 1279,
+      "accuracy": 0.6263,
+      "macro_f1": 0.6196,
+      "ece": 0.0492,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.5089,
+          "aurc": 0.3721,
+          "risk_at_80cov": 0.375
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5567,
+          "aurc": 0.3495,
+          "risk_at_80cov": 0.3506
+        },
+        "prob_std": {
+          "error_auroc": 0.5191,
+          "aurc": 0.3644,
+          "risk_at_80cov": 0.3701
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.5201,
+          "aurc": 0.3639,
+          "risk_at_80cov": 0.3691
+        },
+        "focal_isolation": {
+          "error_auroc": 0.5184,
+          "aurc": 0.3649,
+          "risk_at_80cov": 0.3711
+        },
+        "structured_spar": {
+          "error_auroc": 0.4221,
+          "aurc": 0.4322,
+          "risk_at_80cov": 0.3965
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.606,
+          "aurc": 0.2885,
+          "risk_at_80cov": 0.3457
+        },
+        "entropy": {
+          "error_auroc": 0.606,
+          "aurc": 0.2885,
+          "risk_at_80cov": 0.3457
+        },
+        "combined_stack": {
+          "error_auroc": 0.5886,
+          "aurc": 0.2996,
+          "risk_at_80cov": 0.3516
+        }
+      }
+    },
+    {
+      "source": "LIAR",
+      "target": "OpSpam",
+      "kind": "homogeneous",
+      "seed": 42,
+      "n": 240,
+      "accuracy": 0.525,
+      "macro_f1": 0.5249,
+      "ece": 0.0766,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4674,
+          "aurc": 0.482,
+          "risk_at_80cov": 0.474
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.4648,
+          "aurc": 0.4858,
+          "risk_at_80cov": 0.4948
+        },
+        "prob_std": {
+          "error_auroc": 0.4675,
+          "aurc": 0.4814,
+          "risk_at_80cov": 0.474
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4683,
+          "aurc": 0.4794,
+          "risk_at_80cov": 0.4792
+        },
+        "focal_isolation": {
+          "error_auroc": 0.469,
+          "aurc": 0.4803,
+          "risk_at_80cov": 0.4792
+        },
+        "structured_spar": {
+          "error_auroc": 0.4796,
+          "aurc": 0.4806,
+          "risk_at_80cov": 0.4896
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5201,
+          "aurc": 0.4431,
+          "risk_at_80cov": 0.4896
+        },
+        "entropy": {
+          "error_auroc": 0.5201,
+          "aurc": 0.4431,
+          "risk_at_80cov": 0.4896
+        },
+        "combined_stack": {
+          "error_auroc": 0.567,
+          "aurc": 0.4202,
+          "risk_at_80cov": 0.4688
+        }
+      }
+    },
+    {
+      "source": "LIAR",
+      "target": "FakeOrReal",
+      "kind": "homogeneous",
+      "seed": 42,
+      "n": 909,
+      "accuracy": 0.5776,
+      "macro_f1": 0.5769,
+      "ece": 0.0267,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4915,
+          "aurc": 0.4101,
+          "risk_at_80cov": 0.4231
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5553,
+          "aurc": 0.386,
+          "risk_at_80cov": 0.3942
+        },
+        "prob_std": {
+          "error_auroc": 0.4985,
+          "aurc": 0.4057,
+          "risk_at_80cov": 0.4217
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4995,
+          "aurc": 0.4044,
+          "risk_at_80cov": 0.4162
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4981,
+          "aurc": 0.4063,
+          "risk_at_80cov": 0.4231
+        },
+        "structured_spar": {
+          "error_auroc": 0.4567,
+          "aurc": 0.4603,
+          "risk_at_80cov": 0.4368
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5844,
+          "aurc": 0.3436,
+          "risk_at_80cov": 0.3984
+        },
+        "entropy": {
+          "error_auroc": 0.5844,
+          "aurc": 0.3436,
+          "risk_at_80cov": 0.3984
+        },
+        "combined_stack": {
+          "error_auroc": 0.5829,
+          "aurc": 0.3471,
+          "risk_at_80cov": 0.4038
+        }
+      }
+    },
+    {
+      "source": "LIAR",
+      "target": "LIAR",
+      "kind": "heterogeneous",
+      "seed": 1,
+      "n": 1279,
+      "accuracy": 0.6239,
+      "macro_f1": 0.5858,
+      "ece": 0.0501,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4511,
+          "aurc": 0.4051,
+          "risk_at_80cov": 0.4004
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5562,
+          "aurc": 0.3441,
+          "risk_at_80cov": 0.3779
+        },
+        "prob_std": {
+          "error_auroc": 0.4555,
+          "aurc": 0.4031,
+          "risk_at_80cov": 0.3975
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4556,
+          "aurc": 0.4028,
+          "risk_at_80cov": 0.3984
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4547,
+          "aurc": 0.4034,
+          "risk_at_80cov": 0.3955
+        },
+        "structured_spar": {
+          "error_auroc": 0.4298,
+          "aurc": 0.429,
+          "risk_at_80cov": 0.4062
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.6228,
+          "aurc": 0.28,
+          "risk_at_80cov": 0.3496
+        },
+        "entropy": {
+          "error_auroc": 0.6228,
+          "aurc": 0.28,
+          "risk_at_80cov": 0.3496
+        },
+        "combined_stack": {
+          "error_auroc": 0.6214,
+          "aurc": 0.2782,
+          "risk_at_80cov": 0.3457
+        }
+      }
+    },
+    {
+      "source": "LIAR",
+      "target": "OpSpam",
+      "kind": "heterogeneous",
+      "seed": 1,
+      "n": 240,
+      "accuracy": 0.5375,
+      "macro_f1": 0.4931,
+      "ece": 0.0372,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4682,
+          "aurc": 0.4709,
+          "risk_at_80cov": 0.4792
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.4455,
+          "aurc": 0.5104,
+          "risk_at_80cov": 0.4844
+        },
+        "prob_std": {
+          "error_auroc": 0.4676,
+          "aurc": 0.4716,
+          "risk_at_80cov": 0.4792
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4708,
+          "aurc": 0.4696,
+          "risk_at_80cov": 0.4844
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4659,
+          "aurc": 0.4704,
+          "risk_at_80cov": 0.474
+        },
+        "structured_spar": {
+          "error_auroc": 0.5145,
+          "aurc": 0.4163,
+          "risk_at_80cov": 0.4844
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5078,
+          "aurc": 0.4578,
+          "risk_at_80cov": 0.4323
+        },
+        "entropy": {
+          "error_auroc": 0.5078,
+          "aurc": 0.4578,
+          "risk_at_80cov": 0.4323
+        },
+        "combined_stack": {
+          "error_auroc": 0.5347,
+          "aurc": 0.4388,
+          "risk_at_80cov": 0.4479
+        }
+      }
+    },
+    {
+      "source": "LIAR",
+      "target": "FakeOrReal",
+      "kind": "heterogeneous",
+      "seed": 1,
+      "n": 909,
+      "accuracy": 0.5369,
+      "macro_f1": 0.4552,
+      "ece": 0.0804,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4585,
+          "aurc": 0.4755,
+          "risk_at_80cov": 0.4904
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5289,
+          "aurc": 0.4214,
+          "risk_at_80cov": 0.4478
+        },
+        "prob_std": {
+          "error_auroc": 0.4616,
+          "aurc": 0.4741,
+          "risk_at_80cov": 0.4876
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4625,
+          "aurc": 0.4721,
+          "risk_at_80cov": 0.4849
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4627,
+          "aurc": 0.4752,
+          "risk_at_80cov": 0.4849
+        },
+        "structured_spar": {
+          "error_auroc": 0.4384,
+          "aurc": 0.4993,
+          "risk_at_80cov": 0.4945
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.583,
+          "aurc": 0.3755,
+          "risk_at_80cov": 0.4533
+        },
+        "entropy": {
+          "error_auroc": 0.583,
+          "aurc": 0.3755,
+          "risk_at_80cov": 0.4533
+        },
+        "combined_stack": {
+          "error_auroc": 0.5969,
+          "aurc": 0.368,
+          "risk_at_80cov": 0.4437
+        }
+      }
+    },
+    {
+      "source": "LIAR",
+      "target": "LIAR",
+      "kind": "homogeneous",
+      "seed": 1,
+      "n": 1279,
+      "accuracy": 0.6161,
+      "macro_f1": 0.6095,
+      "ece": 0.0422,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.5149,
+          "aurc": 0.3802,
+          "risk_at_80cov": 0.3672
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5521,
+          "aurc": 0.3678,
+          "risk_at_80cov": 0.3672
+        },
+        "prob_std": {
+          "error_auroc": 0.5248,
+          "aurc": 0.3719,
+          "risk_at_80cov": 0.3701
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.5223,
+          "aurc": 0.3723,
+          "risk_at_80cov": 0.3691
+        },
+        "focal_isolation": {
+          "error_auroc": 0.5256,
+          "aurc": 0.3713,
+          "risk_at_80cov": 0.3672
+        },
+        "structured_spar": {
+          "error_auroc": 0.4618,
+          "aurc": 0.4138,
+          "risk_at_80cov": 0.3896
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.597,
+          "aurc": 0.2977,
+          "risk_at_80cov": 0.3633
+        },
+        "entropy": {
+          "error_auroc": 0.597,
+          "aurc": 0.2977,
+          "risk_at_80cov": 0.3633
+        },
+        "combined_stack": {
+          "error_auroc": 0.5927,
+          "aurc": 0.3059,
+          "risk_at_80cov": 0.3633
+        }
+      }
+    },
+    {
+      "source": "LIAR",
+      "target": "OpSpam",
+      "kind": "homogeneous",
+      "seed": 1,
+      "n": 240,
+      "accuracy": 0.5333,
+      "macro_f1": 0.5312,
+      "ece": 0.0469,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.5149,
+          "aurc": 0.468,
+          "risk_at_80cov": 0.4479
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5169,
+          "aurc": 0.4488,
+          "risk_at_80cov": 0.4792
+        },
+        "prob_std": {
+          "error_auroc": 0.5186,
+          "aurc": 0.4661,
+          "risk_at_80cov": 0.4479
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.5191,
+          "aurc": 0.4653,
+          "risk_at_80cov": 0.4479
+        },
+        "focal_isolation": {
+          "error_auroc": 0.5121,
+          "aurc": 0.4703,
+          "risk_at_80cov": 0.4531
+        },
+        "structured_spar": {
+          "error_auroc": 0.5245,
+          "aurc": 0.4385,
+          "risk_at_80cov": 0.4531
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5202,
+          "aurc": 0.4455,
+          "risk_at_80cov": 0.4583
+        },
+        "entropy": {
+          "error_auroc": 0.5202,
+          "aurc": 0.4455,
+          "risk_at_80cov": 0.4583
+        },
+        "combined_stack": {
+          "error_auroc": 0.5182,
+          "aurc": 0.4376,
+          "risk_at_80cov": 0.4375
+        }
+      }
+    },
+    {
+      "source": "LIAR",
+      "target": "FakeOrReal",
+      "kind": "homogeneous",
+      "seed": 1,
+      "n": 909,
+      "accuracy": 0.5732,
+      "macro_f1": 0.5567,
+      "ece": 0.0664,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.5082,
+          "aurc": 0.4201,
+          "risk_at_80cov": 0.4217
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5356,
+          "aurc": 0.3813,
+          "risk_at_80cov": 0.4203
+        },
+        "prob_std": {
+          "error_auroc": 0.516,
+          "aurc": 0.413,
+          "risk_at_80cov": 0.4162
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.5184,
+          "aurc": 0.4126,
+          "risk_at_80cov": 0.4203
+        },
+        "focal_isolation": {
+          "error_auroc": 0.5114,
+          "aurc": 0.4142,
+          "risk_at_80cov": 0.4258
+        },
+        "structured_spar": {
+          "error_auroc": 0.4458,
+          "aurc": 0.4633,
+          "risk_at_80cov": 0.4492
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5879,
+          "aurc": 0.342,
+          "risk_at_80cov": 0.408
+        },
+        "entropy": {
+          "error_auroc": 0.5879,
+          "aurc": 0.342,
+          "risk_at_80cov": 0.408
+        },
+        "combined_stack": {
+          "error_auroc": 0.5864,
+          "aurc": 0.3427,
+          "risk_at_80cov": 0.4135
+        }
+      }
+    },
+    {
+      "source": "LIAR",
+      "target": "LIAR",
+      "kind": "heterogeneous",
+      "seed": 7,
+      "n": 1279,
+      "accuracy": 0.6263,
+      "macro_f1": 0.5877,
+      "ece": 0.0524,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4492,
+          "aurc": 0.4051,
+          "risk_at_80cov": 0.3984
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5512,
+          "aurc": 0.3465,
+          "risk_at_80cov": 0.376
+        },
+        "prob_std": {
+          "error_auroc": 0.4536,
+          "aurc": 0.4031,
+          "risk_at_80cov": 0.3945
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4537,
+          "aurc": 0.4026,
+          "risk_at_80cov": 0.3975
+        },
+        "focal_isolation": {
+          "error_auroc": 0.453,
+          "aurc": 0.4036,
+          "risk_at_80cov": 0.3945
+        },
+        "structured_spar": {
+          "error_auroc": 0.4276,
+          "aurc": 0.4293,
+          "risk_at_80cov": 0.4023
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.6182,
+          "aurc": 0.28,
+          "risk_at_80cov": 0.3506
+        },
+        "entropy": {
+          "error_auroc": 0.6182,
+          "aurc": 0.28,
+          "risk_at_80cov": 0.3506
+        },
+        "combined_stack": {
+          "error_auroc": 0.6206,
+          "aurc": 0.277,
+          "risk_at_80cov": 0.3428
+        }
+      }
+    },
+    {
+      "source": "LIAR",
+      "target": "OpSpam",
+      "kind": "heterogeneous",
+      "seed": 7,
+      "n": 240,
+      "accuracy": 0.5333,
+      "macro_f1": 0.4872,
+      "ece": 0.0376,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4731,
+          "aurc": 0.4746,
+          "risk_at_80cov": 0.4792
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.4519,
+          "aurc": 0.5111,
+          "risk_at_80cov": 0.4844
+        },
+        "prob_std": {
+          "error_auroc": 0.4724,
+          "aurc": 0.4749,
+          "risk_at_80cov": 0.4792
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.474,
+          "aurc": 0.4747,
+          "risk_at_80cov": 0.4792
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4684,
+          "aurc": 0.4765,
+          "risk_at_80cov": 0.4792
+        },
+        "structured_spar": {
+          "error_auroc": 0.5116,
+          "aurc": 0.4223,
+          "risk_at_80cov": 0.4844
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.514,
+          "aurc": 0.4587,
+          "risk_at_80cov": 0.4375
+        },
+        "entropy": {
+          "error_auroc": 0.514,
+          "aurc": 0.4587,
+          "risk_at_80cov": 0.4375
+        },
+        "combined_stack": {
+          "error_auroc": 0.5412,
+          "aurc": 0.4394,
+          "risk_at_80cov": 0.4427
+        }
+      }
+    },
+    {
+      "source": "LIAR",
+      "target": "FakeOrReal",
+      "kind": "heterogeneous",
+      "seed": 7,
+      "n": 909,
+      "accuracy": 0.5402,
+      "macro_f1": 0.4606,
+      "ece": 0.0829,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4545,
+          "aurc": 0.4773,
+          "risk_at_80cov": 0.4876
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5238,
+          "aurc": 0.4215,
+          "risk_at_80cov": 0.4492
+        },
+        "prob_std": {
+          "error_auroc": 0.4575,
+          "aurc": 0.476,
+          "risk_at_80cov": 0.4863
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4573,
+          "aurc": 0.4748,
+          "risk_at_80cov": 0.4835
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4588,
+          "aurc": 0.4756,
+          "risk_at_80cov": 0.4821
+        },
+        "structured_spar": {
+          "error_auroc": 0.4401,
+          "aurc": 0.495,
+          "risk_at_80cov": 0.4918
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5769,
+          "aurc": 0.3754,
+          "risk_at_80cov": 0.4533
+        },
+        "entropy": {
+          "error_auroc": 0.5769,
+          "aurc": 0.3754,
+          "risk_at_80cov": 0.4533
+        },
+        "combined_stack": {
+          "error_auroc": 0.5918,
+          "aurc": 0.3679,
+          "risk_at_80cov": 0.4437
+        }
+      }
+    },
+    {
+      "source": "LIAR",
+      "target": "LIAR",
+      "kind": "homogeneous",
+      "seed": 7,
+      "n": 1279,
+      "accuracy": 0.6216,
+      "macro_f1": 0.615,
+      "ece": 0.0457,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.5072,
+          "aurc": 0.3626,
+          "risk_at_80cov": 0.375
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5431,
+          "aurc": 0.3644,
+          "risk_at_80cov": 0.3623
+        },
+        "prob_std": {
+          "error_auroc": 0.5181,
+          "aurc": 0.3533,
+          "risk_at_80cov": 0.376
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.5176,
+          "aurc": 0.3541,
+          "risk_at_80cov": 0.3721
+        },
+        "focal_isolation": {
+          "error_auroc": 0.5198,
+          "aurc": 0.3518,
+          "risk_at_80cov": 0.3789
+        },
+        "structured_spar": {
+          "error_auroc": 0.456,
+          "aurc": 0.4095,
+          "risk_at_80cov": 0.3896
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.606,
+          "aurc": 0.291,
+          "risk_at_80cov": 0.3555
+        },
+        "entropy": {
+          "error_auroc": 0.606,
+          "aurc": 0.291,
+          "risk_at_80cov": 0.3555
+        },
+        "combined_stack": {
+          "error_auroc": 0.5957,
+          "aurc": 0.2982,
+          "risk_at_80cov": 0.3584
+        }
+      }
+    },
+    {
+      "source": "LIAR",
+      "target": "OpSpam",
+      "kind": "homogeneous",
+      "seed": 7,
+      "n": 240,
+      "accuracy": 0.55,
+      "macro_f1": 0.55,
+      "ece": 0.0367,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4283,
+          "aurc": 0.514,
+          "risk_at_80cov": 0.474
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.4846,
+          "aurc": 0.4704,
+          "risk_at_80cov": 0.4531
+        },
+        "prob_std": {
+          "error_auroc": 0.4278,
+          "aurc": 0.5154,
+          "risk_at_80cov": 0.4792
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4309,
+          "aurc": 0.5121,
+          "risk_at_80cov": 0.4688
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4263,
+          "aurc": 0.5191,
+          "risk_at_80cov": 0.4583
+        },
+        "structured_spar": {
+          "error_auroc": 0.4209,
+          "aurc": 0.4965,
+          "risk_at_80cov": 0.4896
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.4999,
+          "aurc": 0.4311,
+          "risk_at_80cov": 0.4688
+        },
+        "entropy": {
+          "error_auroc": 0.4999,
+          "aurc": 0.4311,
+          "risk_at_80cov": 0.4688
+        },
+        "combined_stack": {
+          "error_auroc": 0.5052,
+          "aurc": 0.4218,
+          "risk_at_80cov": 0.4531
+        }
+      }
+    },
+    {
+      "source": "LIAR",
+      "target": "FakeOrReal",
+      "kind": "homogeneous",
+      "seed": 7,
+      "n": 909,
+      "accuracy": 0.5699,
+      "macro_f1": 0.5585,
+      "ece": 0.0562,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.5212,
+          "aurc": 0.4212,
+          "risk_at_80cov": 0.419
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5406,
+          "aurc": 0.3866,
+          "risk_at_80cov": 0.4203
+        },
+        "prob_std": {
+          "error_auroc": 0.5251,
+          "aurc": 0.4187,
+          "risk_at_80cov": 0.4203
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.5236,
+          "aurc": 0.4193,
+          "risk_at_80cov": 0.4121
+        },
+        "focal_isolation": {
+          "error_auroc": 0.5273,
+          "aurc": 0.4164,
+          "risk_at_80cov": 0.4162
+        },
+        "structured_spar": {
+          "error_auroc": 0.4647,
+          "aurc": 0.4704,
+          "risk_at_80cov": 0.4451
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5469,
+          "aurc": 0.3761,
+          "risk_at_80cov": 0.4148
+        },
+        "entropy": {
+          "error_auroc": 0.5469,
+          "aurc": 0.3761,
+          "risk_at_80cov": 0.4148
+        },
+        "combined_stack": {
+          "error_auroc": 0.5596,
+          "aurc": 0.3698,
+          "risk_at_80cov": 0.4121
+        }
+      }
+    },
+    {
+      "source": "OpSpam",
+      "target": "LIAR",
+      "kind": "heterogeneous",
+      "seed": 42,
+      "n": 1279,
+      "accuracy": 0.5653,
+      "macro_f1": 0.3724,
+      "ece": 0.1079,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.5193,
+          "aurc": 0.4309,
+          "risk_at_80cov": 0.4297
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5433,
+          "aurc": 0.4053,
+          "risk_at_80cov": 0.4209
+        },
+        "prob_std": {
+          "error_auroc": 0.5352,
+          "aurc": 0.4212,
+          "risk_at_80cov": 0.4297
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.5386,
+          "aurc": 0.419,
+          "risk_at_80cov": 0.4277
+        },
+        "focal_isolation": {
+          "error_auroc": 0.5333,
+          "aurc": 0.4236,
+          "risk_at_80cov": 0.4297
+        },
+        "structured_spar": {
+          "error_auroc": 0.4553,
+          "aurc": 0.4714,
+          "risk_at_80cov": 0.4473
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5558,
+          "aurc": 0.3917,
+          "risk_at_80cov": 0.4131
+        },
+        "entropy": {
+          "error_auroc": 0.5558,
+          "aurc": 0.3917,
+          "risk_at_80cov": 0.4131
+        },
+        "combined_stack": {
+          "error_auroc": 0.5395,
+          "aurc": 0.4026,
+          "risk_at_80cov": 0.416
+        }
+      }
+    },
+    {
+      "source": "OpSpam",
+      "target": "OpSpam",
+      "kind": "heterogeneous",
+      "seed": 42,
+      "n": 240,
+      "accuracy": 0.9083,
+      "macro_f1": 0.9083,
+      "ece": 0.2078,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.3547,
+          "aurc": 0.1404,
+          "risk_at_80cov": 0.0885
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.6936,
+          "aurc": 0.0581,
+          "risk_at_80cov": 0.0781
+        },
+        "prob_std": {
+          "error_auroc": 0.4587,
+          "aurc": 0.1185,
+          "risk_at_80cov": 0.0885
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4618,
+          "aurc": 0.1189,
+          "risk_at_80cov": 0.0885
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4621,
+          "aurc": 0.1174,
+          "risk_at_80cov": 0.0885
+        },
+        "structured_spar": {
+          "error_auroc": 0.3818,
+          "aurc": 0.125,
+          "risk_at_80cov": 0.1042
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.8347,
+          "aurc": 0.0223,
+          "risk_at_80cov": 0.0365
+        },
+        "entropy": {
+          "error_auroc": 0.8347,
+          "aurc": 0.0223,
+          "risk_at_80cov": 0.0365
+        },
+        "combined_stack": {
+          "error_auroc": 0.8324,
+          "aurc": 0.0217,
+          "risk_at_80cov": 0.0573
+        }
+      }
+    },
+    {
+      "source": "OpSpam",
+      "target": "FakeOrReal",
+      "kind": "heterogeneous",
+      "seed": 42,
+      "n": 909,
+      "accuracy": 0.4994,
+      "macro_f1": 0.3426,
+      "ece": 0.205,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4223,
+          "aurc": 0.5696,
+          "risk_at_80cov": 0.522
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.4758,
+          "aurc": 0.5007,
+          "risk_at_80cov": 0.511
+        },
+        "prob_std": {
+          "error_auroc": 0.4143,
+          "aurc": 0.577,
+          "risk_at_80cov": 0.5165
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4176,
+          "aurc": 0.5731,
+          "risk_at_80cov": 0.5165
+        },
+        "focal_isolation": {
+          "error_auroc": 0.414,
+          "aurc": 0.5788,
+          "risk_at_80cov": 0.5165
+        },
+        "structured_spar": {
+          "error_auroc": 0.5361,
+          "aurc": 0.4854,
+          "risk_at_80cov": 0.4712
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.4705,
+          "aurc": 0.5573,
+          "risk_at_80cov": 0.4973
+        },
+        "entropy": {
+          "error_auroc": 0.4705,
+          "aurc": 0.5573,
+          "risk_at_80cov": 0.4973
+        },
+        "combined_stack": {
+          "error_auroc": 0.5005,
+          "aurc": 0.5362,
+          "risk_at_80cov": 0.4794
+        }
+      }
+    },
+    {
+      "source": "OpSpam",
+      "target": "LIAR",
+      "kind": "homogeneous",
+      "seed": 42,
+      "n": 1279,
+      "accuracy": 0.5551,
+      "macro_f1": 0.391,
+      "ece": 0.0173,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4912,
+          "aurc": 0.45,
+          "risk_at_80cov": 0.4453
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5047,
+          "aurc": 0.4418,
+          "risk_at_80cov": 0.4346
+        },
+        "prob_std": {
+          "error_auroc": 0.4919,
+          "aurc": 0.4495,
+          "risk_at_80cov": 0.4453
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4941,
+          "aurc": 0.448,
+          "risk_at_80cov": 0.4424
+        },
+        "focal_isolation": {
+          "error_auroc": 0.49,
+          "aurc": 0.4501,
+          "risk_at_80cov": 0.4482
+        },
+        "structured_spar": {
+          "error_auroc": 0.4736,
+          "aurc": 0.462,
+          "risk_at_80cov": 0.458
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5402,
+          "aurc": 0.4251,
+          "risk_at_80cov": 0.4365
+        },
+        "entropy": {
+          "error_auroc": 0.5402,
+          "aurc": 0.4251,
+          "risk_at_80cov": 0.4365
+        },
+        "combined_stack": {
+          "error_auroc": 0.5381,
+          "aurc": 0.4267,
+          "risk_at_80cov": 0.4355
+        }
+      }
+    },
+    {
+      "source": "OpSpam",
+      "target": "OpSpam",
+      "kind": "homogeneous",
+      "seed": 42,
+      "n": 240,
+      "accuracy": 0.8958,
+      "macro_f1": 0.8958,
+      "ece": 0.2838,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.5012,
+          "aurc": 0.1081,
+          "risk_at_80cov": 0.1042
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5652,
+          "aurc": 0.0813,
+          "risk_at_80cov": 0.0833
+        },
+        "prob_std": {
+          "error_auroc": 0.52,
+          "aurc": 0.1035,
+          "risk_at_80cov": 0.099
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.522,
+          "aurc": 0.104,
+          "risk_at_80cov": 0.0938
+        },
+        "focal_isolation": {
+          "error_auroc": 0.5202,
+          "aurc": 0.1032,
+          "risk_at_80cov": 0.099
+        },
+        "structured_spar": {
+          "error_auroc": 0.2956,
+          "aurc": 0.1804,
+          "risk_at_80cov": 0.125
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.8283,
+          "aurc": 0.0262,
+          "risk_at_80cov": 0.0521
+        },
+        "entropy": {
+          "error_auroc": 0.8283,
+          "aurc": 0.0262,
+          "risk_at_80cov": 0.0521
+        },
+        "combined_stack": {
+          "error_auroc": 0.7792,
+          "aurc": 0.0416,
+          "risk_at_80cov": 0.0573
+        }
+      }
+    },
+    {
+      "source": "OpSpam",
+      "target": "FakeOrReal",
+      "kind": "homogeneous",
+      "seed": 42,
+      "n": 909,
+      "accuracy": 0.4994,
+      "macro_f1": 0.3603,
+      "ece": 0.1009,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.3369,
+          "aurc": 0.6321,
+          "risk_at_80cov": 0.544
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.508,
+          "aurc": 0.4717,
+          "risk_at_80cov": 0.489
+        },
+        "prob_std": {
+          "error_auroc": 0.3382,
+          "aurc": 0.6312,
+          "risk_at_80cov": 0.5467
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.3394,
+          "aurc": 0.6308,
+          "risk_at_80cov": 0.5495
+        },
+        "focal_isolation": {
+          "error_auroc": 0.3377,
+          "aurc": 0.6316,
+          "risk_at_80cov": 0.5385
+        },
+        "structured_spar": {
+          "error_auroc": 0.3727,
+          "aurc": 0.602,
+          "risk_at_80cov": 0.5357
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5406,
+          "aurc": 0.4862,
+          "risk_at_80cov": 0.4904
+        },
+        "entropy": {
+          "error_auroc": 0.5406,
+          "aurc": 0.4862,
+          "risk_at_80cov": 0.4904
+        },
+        "combined_stack": {
+          "error_auroc": 0.604,
+          "aurc": 0.4128,
+          "risk_at_80cov": 0.4753
+        }
+      }
+    },
+    {
+      "source": "OpSpam",
+      "target": "LIAR",
+      "kind": "heterogeneous",
+      "seed": 1,
+      "n": 1279,
+      "accuracy": 0.5637,
+      "macro_f1": 0.3718,
+      "ece": 0.1046,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.5171,
+          "aurc": 0.4375,
+          "risk_at_80cov": 0.4355
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5424,
+          "aurc": 0.4078,
+          "risk_at_80cov": 0.4229
+        },
+        "prob_std": {
+          "error_auroc": 0.5326,
+          "aurc": 0.4282,
+          "risk_at_80cov": 0.4297
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.5355,
+          "aurc": 0.4258,
+          "risk_at_80cov": 0.4355
+        },
+        "focal_isolation": {
+          "error_auroc": 0.5308,
+          "aurc": 0.4296,
+          "risk_at_80cov": 0.4287
+        },
+        "structured_spar": {
+          "error_auroc": 0.4616,
+          "aurc": 0.4654,
+          "risk_at_80cov": 0.4443
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5589,
+          "aurc": 0.3929,
+          "risk_at_80cov": 0.4189
+        },
+        "entropy": {
+          "error_auroc": 0.5589,
+          "aurc": 0.3929,
+          "risk_at_80cov": 0.4189
+        },
+        "combined_stack": {
+          "error_auroc": 0.5381,
+          "aurc": 0.4066,
+          "risk_at_80cov": 0.418
+        }
+      }
+    },
+    {
+      "source": "OpSpam",
+      "target": "OpSpam",
+      "kind": "heterogeneous",
+      "seed": 1,
+      "n": 240,
+      "accuracy": 0.9083,
+      "macro_f1": 0.9083,
+      "ece": 0.208,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.3069,
+          "aurc": 0.1577,
+          "risk_at_80cov": 0.099
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.6919,
+          "aurc": 0.0581,
+          "risk_at_80cov": 0.0781
+        },
+        "prob_std": {
+          "error_auroc": 0.4103,
+          "aurc": 0.1339,
+          "risk_at_80cov": 0.0938
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4116,
+          "aurc": 0.1375,
+          "risk_at_80cov": 0.0938
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4149,
+          "aurc": 0.1296,
+          "risk_at_80cov": 0.0938
+        },
+        "structured_spar": {
+          "error_auroc": 0.3447,
+          "aurc": 0.1435,
+          "risk_at_80cov": 0.1042
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.8322,
+          "aurc": 0.0226,
+          "risk_at_80cov": 0.0417
+        },
+        "entropy": {
+          "error_auroc": 0.8322,
+          "aurc": 0.0226,
+          "risk_at_80cov": 0.0417
+        },
+        "combined_stack": {
+          "error_auroc": 0.7994,
+          "aurc": 0.0252,
+          "risk_at_80cov": 0.0625
+        }
+      }
+    },
+    {
+      "source": "OpSpam",
+      "target": "FakeOrReal",
+      "kind": "heterogeneous",
+      "seed": 1,
+      "n": 909,
+      "accuracy": 0.4994,
+      "macro_f1": 0.3426,
+      "ece": 0.2062,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4229,
+          "aurc": 0.5713,
+          "risk_at_80cov": 0.5206
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.4733,
+          "aurc": 0.5032,
+          "risk_at_80cov": 0.5137
+        },
+        "prob_std": {
+          "error_auroc": 0.413,
+          "aurc": 0.5797,
+          "risk_at_80cov": 0.5179
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4145,
+          "aurc": 0.5774,
+          "risk_at_80cov": 0.522
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4126,
+          "aurc": 0.5813,
+          "risk_at_80cov": 0.5151
+        },
+        "structured_spar": {
+          "error_auroc": 0.5387,
+          "aurc": 0.4856,
+          "risk_at_80cov": 0.4725
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.469,
+          "aurc": 0.5589,
+          "risk_at_80cov": 0.5
+        },
+        "entropy": {
+          "error_auroc": 0.469,
+          "aurc": 0.5589,
+          "risk_at_80cov": 0.5
+        },
+        "combined_stack": {
+          "error_auroc": 0.5034,
+          "aurc": 0.5302,
+          "risk_at_80cov": 0.4863
+        }
+      }
+    },
+    {
+      "source": "OpSpam",
+      "target": "LIAR",
+      "kind": "homogeneous",
+      "seed": 1,
+      "n": 1279,
+      "accuracy": 0.5551,
+      "macro_f1": 0.391,
+      "ece": 0.0183,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.5139,
+          "aurc": 0.4337,
+          "risk_at_80cov": 0.4463
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5118,
+          "aurc": 0.441,
+          "risk_at_80cov": 0.4355
+        },
+        "prob_std": {
+          "error_auroc": 0.5142,
+          "aurc": 0.4339,
+          "risk_at_80cov": 0.4463
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.5135,
+          "aurc": 0.4344,
+          "risk_at_80cov": 0.4434
+        },
+        "focal_isolation": {
+          "error_auroc": 0.5152,
+          "aurc": 0.4337,
+          "risk_at_80cov": 0.4473
+        },
+        "structured_spar": {
+          "error_auroc": 0.4735,
+          "aurc": 0.471,
+          "risk_at_80cov": 0.4434
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5455,
+          "aurc": 0.4224,
+          "risk_at_80cov": 0.4316
+        },
+        "entropy": {
+          "error_auroc": 0.5455,
+          "aurc": 0.4224,
+          "risk_at_80cov": 0.4316
+        },
+        "combined_stack": {
+          "error_auroc": 0.5442,
+          "aurc": 0.4223,
+          "risk_at_80cov": 0.4355
+        }
+      }
+    },
+    {
+      "source": "OpSpam",
+      "target": "OpSpam",
+      "kind": "homogeneous",
+      "seed": 1,
+      "n": 240,
+      "accuracy": 0.8917,
+      "macro_f1": 0.8917,
+      "ece": 0.2811,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.5944,
+          "aurc": 0.0753,
+          "risk_at_80cov": 0.1042
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.6495,
+          "aurc": 0.07,
+          "risk_at_80cov": 0.0781
+        },
+        "prob_std": {
+          "error_auroc": 0.6091,
+          "aurc": 0.0716,
+          "risk_at_80cov": 0.099
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.6019,
+          "aurc": 0.0732,
+          "risk_at_80cov": 0.099
+        },
+        "focal_isolation": {
+          "error_auroc": 0.6174,
+          "aurc": 0.0701,
+          "risk_at_80cov": 0.099
+        },
+        "structured_spar": {
+          "error_auroc": 0.2185,
+          "aurc": 0.1901,
+          "risk_at_80cov": 0.1354
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.8497,
+          "aurc": 0.0251,
+          "risk_at_80cov": 0.0573
+        },
+        "entropy": {
+          "error_auroc": 0.8497,
+          "aurc": 0.0251,
+          "risk_at_80cov": 0.0573
+        },
+        "combined_stack": {
+          "error_auroc": 0.8205,
+          "aurc": 0.0292,
+          "risk_at_80cov": 0.0521
+        }
+      }
+    },
+    {
+      "source": "OpSpam",
+      "target": "FakeOrReal",
+      "kind": "homogeneous",
+      "seed": 1,
+      "n": 909,
+      "accuracy": 0.495,
+      "macro_f1": 0.3477,
+      "ece": 0.1067,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4955,
+          "aurc": 0.5182,
+          "risk_at_80cov": 0.5041
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.514,
+          "aurc": 0.4832,
+          "risk_at_80cov": 0.4931
+        },
+        "prob_std": {
+          "error_auroc": 0.4965,
+          "aurc": 0.5171,
+          "risk_at_80cov": 0.5055
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4998,
+          "aurc": 0.5158,
+          "risk_at_80cov": 0.5041
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4939,
+          "aurc": 0.5177,
+          "risk_at_80cov": 0.5069
+        },
+        "structured_spar": {
+          "error_auroc": 0.4516,
+          "aurc": 0.5644,
+          "risk_at_80cov": 0.5124
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5648,
+          "aurc": 0.4741,
+          "risk_at_80cov": 0.4849
+        },
+        "entropy": {
+          "error_auroc": 0.5648,
+          "aurc": 0.4741,
+          "risk_at_80cov": 0.4849
+        },
+        "combined_stack": {
+          "error_auroc": 0.5693,
+          "aurc": 0.4716,
+          "risk_at_80cov": 0.4808
+        }
+      }
+    },
+    {
+      "source": "OpSpam",
+      "target": "LIAR",
+      "kind": "heterogeneous",
+      "seed": 7,
+      "n": 1279,
+      "accuracy": 0.5637,
+      "macro_f1": 0.3718,
+      "ece": 0.1053,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.5199,
+          "aurc": 0.4358,
+          "risk_at_80cov": 0.4346
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5468,
+          "aurc": 0.4029,
+          "risk_at_80cov": 0.4219
+        },
+        "prob_std": {
+          "error_auroc": 0.5357,
+          "aurc": 0.4261,
+          "risk_at_80cov": 0.4307
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.5377,
+          "aurc": 0.4247,
+          "risk_at_80cov": 0.4316
+        },
+        "focal_isolation": {
+          "error_auroc": 0.5348,
+          "aurc": 0.4268,
+          "risk_at_80cov": 0.4316
+        },
+        "structured_spar": {
+          "error_auroc": 0.4527,
+          "aurc": 0.4781,
+          "risk_at_80cov": 0.4434
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5625,
+          "aurc": 0.3888,
+          "risk_at_80cov": 0.4189
+        },
+        "entropy": {
+          "error_auroc": 0.5625,
+          "aurc": 0.3888,
+          "risk_at_80cov": 0.4189
+        },
+        "combined_stack": {
+          "error_auroc": 0.5314,
+          "aurc": 0.4088,
+          "risk_at_80cov": 0.4209
+        }
+      }
+    },
+    {
+      "source": "OpSpam",
+      "target": "OpSpam",
+      "kind": "heterogeneous",
+      "seed": 7,
+      "n": 240,
+      "accuracy": 0.9083,
+      "macro_f1": 0.9083,
+      "ece": 0.2076,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.3422,
+          "aurc": 0.1445,
+          "risk_at_80cov": 0.0938
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.6802,
+          "aurc": 0.0602,
+          "risk_at_80cov": 0.0833
+        },
+        "prob_std": {
+          "error_auroc": 0.446,
+          "aurc": 0.1203,
+          "risk_at_80cov": 0.0885
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4533,
+          "aurc": 0.1224,
+          "risk_at_80cov": 0.0885
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4414,
+          "aurc": 0.1174,
+          "risk_at_80cov": 0.0885
+        },
+        "structured_spar": {
+          "error_auroc": 0.3828,
+          "aurc": 0.1249,
+          "risk_at_80cov": 0.1042
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.8372,
+          "aurc": 0.022,
+          "risk_at_80cov": 0.0417
+        },
+        "entropy": {
+          "error_auroc": 0.8372,
+          "aurc": 0.022,
+          "risk_at_80cov": 0.0417
+        },
+        "combined_stack": {
+          "error_auroc": 0.8161,
+          "aurc": 0.0234,
+          "risk_at_80cov": 0.0573
+        }
+      }
+    },
+    {
+      "source": "OpSpam",
+      "target": "FakeOrReal",
+      "kind": "heterogeneous",
+      "seed": 7,
+      "n": 909,
+      "accuracy": 0.4994,
+      "macro_f1": 0.3426,
+      "ece": 0.2006,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4149,
+          "aurc": 0.5739,
+          "risk_at_80cov": 0.5234
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.4526,
+          "aurc": 0.5136,
+          "risk_at_80cov": 0.5151
+        },
+        "prob_std": {
+          "error_auroc": 0.4043,
+          "aurc": 0.5841,
+          "risk_at_80cov": 0.5206
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4047,
+          "aurc": 0.5812,
+          "risk_at_80cov": 0.522
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4045,
+          "aurc": 0.5852,
+          "risk_at_80cov": 0.5137
+        },
+        "structured_spar": {
+          "error_auroc": 0.5483,
+          "aurc": 0.4782,
+          "risk_at_80cov": 0.4684
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.46,
+          "aurc": 0.5671,
+          "risk_at_80cov": 0.4973
+        },
+        "entropy": {
+          "error_auroc": 0.46,
+          "aurc": 0.5671,
+          "risk_at_80cov": 0.4973
+        },
+        "combined_stack": {
+          "error_auroc": 0.52,
+          "aurc": 0.5138,
+          "risk_at_80cov": 0.4794
+        }
+      }
+    },
+    {
+      "source": "OpSpam",
+      "target": "LIAR",
+      "kind": "homogeneous",
+      "seed": 7,
+      "n": 1279,
+      "accuracy": 0.5575,
+      "macro_f1": 0.3894,
+      "ece": 0.0164,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.5274,
+          "aurc": 0.425,
+          "risk_at_80cov": 0.4219
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5045,
+          "aurc": 0.4421,
+          "risk_at_80cov": 0.4375
+        },
+        "prob_std": {
+          "error_auroc": 0.5283,
+          "aurc": 0.4244,
+          "risk_at_80cov": 0.4238
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.5289,
+          "aurc": 0.4235,
+          "risk_at_80cov": 0.4277
+        },
+        "focal_isolation": {
+          "error_auroc": 0.527,
+          "aurc": 0.4253,
+          "risk_at_80cov": 0.4209
+        },
+        "structured_spar": {
+          "error_auroc": 0.4779,
+          "aurc": 0.4472,
+          "risk_at_80cov": 0.4424
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5492,
+          "aurc": 0.4142,
+          "risk_at_80cov": 0.4307
+        },
+        "entropy": {
+          "error_auroc": 0.5492,
+          "aurc": 0.4142,
+          "risk_at_80cov": 0.4307
+        },
+        "combined_stack": {
+          "error_auroc": 0.5458,
+          "aurc": 0.4164,
+          "risk_at_80cov": 0.4326
+        }
+      }
+    },
+    {
+      "source": "OpSpam",
+      "target": "OpSpam",
+      "kind": "homogeneous",
+      "seed": 7,
+      "n": 240,
+      "accuracy": 0.8917,
+      "macro_f1": 0.8917,
+      "ece": 0.2782,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.472,
+          "aurc": 0.1124,
+          "risk_at_80cov": 0.1146
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.627,
+          "aurc": 0.0792,
+          "risk_at_80cov": 0.0833
+        },
+        "prob_std": {
+          "error_auroc": 0.4889,
+          "aurc": 0.1064,
+          "risk_at_80cov": 0.1146
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4914,
+          "aurc": 0.107,
+          "risk_at_80cov": 0.1146
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4903,
+          "aurc": 0.1067,
+          "risk_at_80cov": 0.1146
+        },
+        "structured_spar": {
+          "error_auroc": 0.2471,
+          "aurc": 0.1951,
+          "risk_at_80cov": 0.1302
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.8251,
+          "aurc": 0.0281,
+          "risk_at_80cov": 0.0625
+        },
+        "entropy": {
+          "error_auroc": 0.8251,
+          "aurc": 0.0281,
+          "risk_at_80cov": 0.0625
+        },
+        "combined_stack": {
+          "error_auroc": 0.8161,
+          "aurc": 0.0295,
+          "risk_at_80cov": 0.0573
+        }
+      }
+    },
+    {
+      "source": "OpSpam",
+      "target": "FakeOrReal",
+      "kind": "homogeneous",
+      "seed": 7,
+      "n": 909,
+      "accuracy": 0.5072,
+      "macro_f1": 0.3774,
+      "ece": 0.0976,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4952,
+          "aurc": 0.4832,
+          "risk_at_80cov": 0.4876
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.4961,
+          "aurc": 0.4739,
+          "risk_at_80cov": 0.4904
+        },
+        "prob_std": {
+          "error_auroc": 0.4962,
+          "aurc": 0.4825,
+          "risk_at_80cov": 0.4904
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4951,
+          "aurc": 0.4824,
+          "risk_at_80cov": 0.4904
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4967,
+          "aurc": 0.4825,
+          "risk_at_80cov": 0.4918
+        },
+        "structured_spar": {
+          "error_auroc": 0.4796,
+          "aurc": 0.5008,
+          "risk_at_80cov": 0.4918
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5351,
+          "aurc": 0.4775,
+          "risk_at_80cov": 0.4863
+        },
+        "entropy": {
+          "error_auroc": 0.5351,
+          "aurc": 0.4775,
+          "risk_at_80cov": 0.4863
+        },
+        "combined_stack": {
+          "error_auroc": 0.5333,
+          "aurc": 0.4775,
+          "risk_at_80cov": 0.4876
+        }
+      }
+    },
+    {
+      "source": "FakeOrReal",
+      "target": "LIAR",
+      "kind": "heterogeneous",
+      "seed": 42,
+      "n": 1279,
+      "accuracy": 0.4863,
+      "macro_f1": 0.4707,
+      "ece": 0.1662,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4793,
+          "aurc": 0.539,
+          "risk_at_80cov": 0.5205
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.4905,
+          "aurc": 0.5243,
+          "risk_at_80cov": 0.5146
+        },
+        "prob_std": {
+          "error_auroc": 0.4763,
+          "aurc": 0.5414,
+          "risk_at_80cov": 0.5186
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4762,
+          "aurc": 0.5413,
+          "risk_at_80cov": 0.5225
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4765,
+          "aurc": 0.5409,
+          "risk_at_80cov": 0.5156
+        },
+        "structured_spar": {
+          "error_auroc": 0.5126,
+          "aurc": 0.4971,
+          "risk_at_80cov": 0.5186
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.4735,
+          "aurc": 0.5293,
+          "risk_at_80cov": 0.5225
+        },
+        "entropy": {
+          "error_auroc": 0.4735,
+          "aurc": 0.5293,
+          "risk_at_80cov": 0.5225
+        },
+        "combined_stack": {
+          "error_auroc": 0.4753,
+          "aurc": 0.5265,
+          "risk_at_80cov": 0.5234
+        }
+      }
+    },
+    {
+      "source": "FakeOrReal",
+      "target": "OpSpam",
+      "kind": "heterogeneous",
+      "seed": 42,
+      "n": 240,
+      "accuracy": 0.5,
+      "macro_f1": 0.3333,
+      "ece": 0.3287,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4076,
+          "aurc": 0.5504,
+          "risk_at_80cov": 0.5312
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5083,
+          "aurc": 0.4663,
+          "risk_at_80cov": 0.474
+        },
+        "prob_std": {
+          "error_auroc": 0.4734,
+          "aurc": 0.5214,
+          "risk_at_80cov": 0.5104
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4623,
+          "aurc": 0.5254,
+          "risk_at_80cov": 0.5208
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4838,
+          "aurc": 0.5178,
+          "risk_at_80cov": 0.5052
+        },
+        "structured_spar": {
+          "error_auroc": 0.5004,
+          "aurc": 0.4958,
+          "risk_at_80cov": 0.4948
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5735,
+          "aurc": 0.4459,
+          "risk_at_80cov": 0.4635
+        },
+        "entropy": {
+          "error_auroc": 0.5735,
+          "aurc": 0.4459,
+          "risk_at_80cov": 0.4635
+        },
+        "combined_stack": {
+          "error_auroc": 0.5803,
+          "aurc": 0.4412,
+          "risk_at_80cov": 0.4583
+        }
+      }
+    },
+    {
+      "source": "FakeOrReal",
+      "target": "FakeOrReal",
+      "kind": "heterogeneous",
+      "seed": 42,
+      "n": 909,
+      "accuracy": 0.9494,
+      "macro_f1": 0.9494,
+      "ece": 0.1411,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.3748,
+          "aurc": 0.0841,
+          "risk_at_80cov": 0.0563
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.6613,
+          "aurc": 0.027,
+          "risk_at_80cov": 0.0302
+        },
+        "prob_std": {
+          "error_auroc": 0.5427,
+          "aurc": 0.0445,
+          "risk_at_80cov": 0.0508
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.5367,
+          "aurc": 0.0457,
+          "risk_at_80cov": 0.0522
+        },
+        "focal_isolation": {
+          "error_auroc": 0.5491,
+          "aurc": 0.0435,
+          "risk_at_80cov": 0.0495
+        },
+        "structured_spar": {
+          "error_auroc": 0.2963,
+          "aurc": 0.0995,
+          "risk_at_80cov": 0.0604
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.8872,
+          "aurc": 0.0086,
+          "risk_at_80cov": 0.0151
+        },
+        "entropy": {
+          "error_auroc": 0.8872,
+          "aurc": 0.0086,
+          "risk_at_80cov": 0.0151
+        },
+        "combined_stack": {
+          "error_auroc": 0.9087,
+          "aurc": 0.0072,
+          "risk_at_80cov": 0.0069
+        }
+      }
+    },
+    {
+      "source": "FakeOrReal",
+      "target": "LIAR",
+      "kind": "homogeneous",
+      "seed": 42,
+      "n": 1279,
+      "accuracy": 0.4464,
+      "macro_f1": 0.3508,
+      "ece": 0.2343,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4595,
+          "aurc": 0.5786,
+          "risk_at_80cov": 0.5723
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.4904,
+          "aurc": 0.5373,
+          "risk_at_80cov": 0.5635
+        },
+        "prob_std": {
+          "error_auroc": 0.4627,
+          "aurc": 0.5762,
+          "risk_at_80cov": 0.5693
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4632,
+          "aurc": 0.5768,
+          "risk_at_80cov": 0.5703
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4622,
+          "aurc": 0.5761,
+          "risk_at_80cov": 0.5674
+        },
+        "structured_spar": {
+          "error_auroc": 0.4794,
+          "aurc": 0.5523,
+          "risk_at_80cov": 0.5615
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5038,
+          "aurc": 0.5373,
+          "risk_at_80cov": 0.5605
+        },
+        "entropy": {
+          "error_auroc": 0.5038,
+          "aurc": 0.5373,
+          "risk_at_80cov": 0.5605
+        },
+        "combined_stack": {
+          "error_auroc": 0.5084,
+          "aurc": 0.5317,
+          "risk_at_80cov": 0.5615
+        }
+      }
+    },
+    {
+      "source": "FakeOrReal",
+      "target": "OpSpam",
+      "kind": "homogeneous",
+      "seed": 42,
+      "n": 240,
+      "accuracy": 0.5083,
+      "macro_f1": 0.3516,
+      "ece": 0.2399,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.5115,
+          "aurc": 0.4849,
+          "risk_at_80cov": 0.474
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.4959,
+          "aurc": 0.4625,
+          "risk_at_80cov": 0.474
+        },
+        "prob_std": {
+          "error_auroc": 0.5206,
+          "aurc": 0.4819,
+          "risk_at_80cov": 0.4792
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.5207,
+          "aurc": 0.4819,
+          "risk_at_80cov": 0.4844
+        },
+        "focal_isolation": {
+          "error_auroc": 0.5214,
+          "aurc": 0.4816,
+          "risk_at_80cov": 0.4792
+        },
+        "structured_spar": {
+          "error_auroc": 0.4949,
+          "aurc": 0.4766,
+          "risk_at_80cov": 0.4896
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5629,
+          "aurc": 0.4229,
+          "risk_at_80cov": 0.474
+        },
+        "entropy": {
+          "error_auroc": 0.5629,
+          "aurc": 0.4229,
+          "risk_at_80cov": 0.474
+        },
+        "combined_stack": {
+          "error_auroc": 0.564,
+          "aurc": 0.426,
+          "risk_at_80cov": 0.474
+        }
+      }
+    },
+    {
+      "source": "FakeOrReal",
+      "target": "FakeOrReal",
+      "kind": "homogeneous",
+      "seed": 42,
+      "n": 909,
+      "accuracy": 0.9285,
+      "macro_f1": 0.9285,
+      "ece": 0.1515,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.6108,
+          "aurc": 0.0459,
+          "risk_at_80cov": 0.0646
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.6147,
+          "aurc": 0.0492,
+          "risk_at_80cov": 0.0549
+        },
+        "prob_std": {
+          "error_auroc": 0.694,
+          "aurc": 0.0335,
+          "risk_at_80cov": 0.0577
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.692,
+          "aurc": 0.0337,
+          "risk_at_80cov": 0.0604
+        },
+        "focal_isolation": {
+          "error_auroc": 0.6972,
+          "aurc": 0.0332,
+          "risk_at_80cov": 0.0549
+        },
+        "structured_spar": {
+          "error_auroc": 0.2986,
+          "aurc": 0.1216,
+          "risk_at_80cov": 0.0838
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.8839,
+          "aurc": 0.0125,
+          "risk_at_80cov": 0.0288
+        },
+        "entropy": {
+          "error_auroc": 0.8839,
+          "aurc": 0.0125,
+          "risk_at_80cov": 0.0288
+        },
+        "combined_stack": {
+          "error_auroc": 0.8797,
+          "aurc": 0.0129,
+          "risk_at_80cov": 0.0302
+        }
+      }
+    },
+    {
+      "source": "FakeOrReal",
+      "target": "LIAR",
+      "kind": "heterogeneous",
+      "seed": 1,
+      "n": 1279,
+      "accuracy": 0.4855,
+      "macro_f1": 0.4706,
+      "ece": 0.1611,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4838,
+          "aurc": 0.537,
+          "risk_at_80cov": 0.5215
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.4918,
+          "aurc": 0.524,
+          "risk_at_80cov": 0.5117
+        },
+        "prob_std": {
+          "error_auroc": 0.4813,
+          "aurc": 0.5391,
+          "risk_at_80cov": 0.5195
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4817,
+          "aurc": 0.5385,
+          "risk_at_80cov": 0.5215
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4816,
+          "aurc": 0.5386,
+          "risk_at_80cov": 0.5156
+        },
+        "structured_spar": {
+          "error_auroc": 0.5075,
+          "aurc": 0.505,
+          "risk_at_80cov": 0.5166
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.4821,
+          "aurc": 0.5253,
+          "risk_at_80cov": 0.5186
+        },
+        "entropy": {
+          "error_auroc": 0.4821,
+          "aurc": 0.5253,
+          "risk_at_80cov": 0.5186
+        },
+        "combined_stack": {
+          "error_auroc": 0.4802,
+          "aurc": 0.5245,
+          "risk_at_80cov": 0.5234
+        }
+      }
+    },
+    {
+      "source": "FakeOrReal",
+      "target": "OpSpam",
+      "kind": "heterogeneous",
+      "seed": 1,
+      "n": 240,
+      "accuracy": 0.5,
+      "macro_f1": 0.3333,
+      "ece": 0.3289,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4109,
+          "aurc": 0.5475,
+          "risk_at_80cov": 0.5312
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5042,
+          "aurc": 0.4665,
+          "risk_at_80cov": 0.474
+        },
+        "prob_std": {
+          "error_auroc": 0.4771,
+          "aurc": 0.5117,
+          "risk_at_80cov": 0.5052
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4697,
+          "aurc": 0.5184,
+          "risk_at_80cov": 0.5156
+        },
+        "focal_isolation": {
+          "error_auroc": 0.487,
+          "aurc": 0.5082,
+          "risk_at_80cov": 0.5052
+        },
+        "structured_spar": {
+          "error_auroc": 0.4951,
+          "aurc": 0.4994,
+          "risk_at_80cov": 0.5
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5741,
+          "aurc": 0.4465,
+          "risk_at_80cov": 0.4635
+        },
+        "entropy": {
+          "error_auroc": 0.5741,
+          "aurc": 0.4465,
+          "risk_at_80cov": 0.4635
+        },
+        "combined_stack": {
+          "error_auroc": 0.5842,
+          "aurc": 0.4343,
+          "risk_at_80cov": 0.4583
+        }
+      }
+    },
+    {
+      "source": "FakeOrReal",
+      "target": "FakeOrReal",
+      "kind": "heterogeneous",
+      "seed": 1,
+      "n": 909,
+      "accuracy": 0.9494,
+      "macro_f1": 0.9494,
+      "ece": 0.1406,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.3668,
+          "aurc": 0.0931,
+          "risk_at_80cov": 0.0549
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.6621,
+          "aurc": 0.0275,
+          "risk_at_80cov": 0.0316
+        },
+        "prob_std": {
+          "error_auroc": 0.5251,
+          "aurc": 0.0513,
+          "risk_at_80cov": 0.0508
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.5206,
+          "aurc": 0.0518,
+          "risk_at_80cov": 0.0522
+        },
+        "focal_isolation": {
+          "error_auroc": 0.53,
+          "aurc": 0.0511,
+          "risk_at_80cov": 0.0495
+        },
+        "structured_spar": {
+          "error_auroc": 0.2941,
+          "aurc": 0.1031,
+          "risk_at_80cov": 0.0604
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.8901,
+          "aurc": 0.0084,
+          "risk_at_80cov": 0.0151
+        },
+        "entropy": {
+          "error_auroc": 0.8901,
+          "aurc": 0.0084,
+          "risk_at_80cov": 0.0151
+        },
+        "combined_stack": {
+          "error_auroc": 0.9093,
+          "aurc": 0.0071,
+          "risk_at_80cov": 0.0096
+        }
+      }
+    },
+    {
+      "source": "FakeOrReal",
+      "target": "LIAR",
+      "kind": "homogeneous",
+      "seed": 1,
+      "n": 1279,
+      "accuracy": 0.4449,
+      "macro_f1": 0.3543,
+      "ece": 0.2322,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.481,
+          "aurc": 0.5731,
+          "risk_at_80cov": 0.5576
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.4851,
+          "aurc": 0.5469,
+          "risk_at_80cov": 0.5693
+        },
+        "prob_std": {
+          "error_auroc": 0.484,
+          "aurc": 0.5713,
+          "risk_at_80cov": 0.5557
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4845,
+          "aurc": 0.5701,
+          "risk_at_80cov": 0.5537
+        },
+        "focal_isolation": {
+          "error_auroc": 0.484,
+          "aurc": 0.5719,
+          "risk_at_80cov": 0.5576
+        },
+        "structured_spar": {
+          "error_auroc": 0.4918,
+          "aurc": 0.5648,
+          "risk_at_80cov": 0.5508
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5076,
+          "aurc": 0.5381,
+          "risk_at_80cov": 0.5635
+        },
+        "entropy": {
+          "error_auroc": 0.5076,
+          "aurc": 0.5381,
+          "risk_at_80cov": 0.5635
+        },
+        "combined_stack": {
+          "error_auroc": 0.5052,
+          "aurc": 0.5462,
+          "risk_at_80cov": 0.5674
+        }
+      }
+    },
+    {
+      "source": "FakeOrReal",
+      "target": "OpSpam",
+      "kind": "homogeneous",
+      "seed": 1,
+      "n": 240,
+      "accuracy": 0.5,
+      "macro_f1": 0.3333,
+      "ece": 0.2427,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.541,
+          "aurc": 0.471,
+          "risk_at_80cov": 0.4948
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5083,
+          "aurc": 0.4628,
+          "risk_at_80cov": 0.474
+        },
+        "prob_std": {
+          "error_auroc": 0.5451,
+          "aurc": 0.467,
+          "risk_at_80cov": 0.4896
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.5443,
+          "aurc": 0.4693,
+          "risk_at_80cov": 0.4896
+        },
+        "focal_isolation": {
+          "error_auroc": 0.5467,
+          "aurc": 0.4653,
+          "risk_at_80cov": 0.5
+        },
+        "structured_spar": {
+          "error_auroc": 0.5247,
+          "aurc": 0.4893,
+          "risk_at_80cov": 0.4948
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5673,
+          "aurc": 0.4323,
+          "risk_at_80cov": 0.4896
+        },
+        "entropy": {
+          "error_auroc": 0.5673,
+          "aurc": 0.4323,
+          "risk_at_80cov": 0.4896
+        },
+        "combined_stack": {
+          "error_auroc": 0.5708,
+          "aurc": 0.4307,
+          "risk_at_80cov": 0.4792
+        }
+      }
+    },
+    {
+      "source": "FakeOrReal",
+      "target": "FakeOrReal",
+      "kind": "homogeneous",
+      "seed": 1,
+      "n": 909,
+      "accuracy": 0.9274,
+      "macro_f1": 0.9274,
+      "ece": 0.1524,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.6082,
+          "aurc": 0.0546,
+          "risk_at_80cov": 0.0604
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.6123,
+          "aurc": 0.0541,
+          "risk_at_80cov": 0.0591
+        },
+        "prob_std": {
+          "error_auroc": 0.6784,
+          "aurc": 0.0406,
+          "risk_at_80cov": 0.0508
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.678,
+          "aurc": 0.0406,
+          "risk_at_80cov": 0.0522
+        },
+        "focal_isolation": {
+          "error_auroc": 0.6778,
+          "aurc": 0.0406,
+          "risk_at_80cov": 0.0536
+        },
+        "structured_spar": {
+          "error_auroc": 0.297,
+          "aurc": 0.1373,
+          "risk_at_80cov": 0.081
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.8802,
+          "aurc": 0.0132,
+          "risk_at_80cov": 0.033
+        },
+        "entropy": {
+          "error_auroc": 0.8802,
+          "aurc": 0.0132,
+          "risk_at_80cov": 0.033
+        },
+        "combined_stack": {
+          "error_auroc": 0.8652,
+          "aurc": 0.0147,
+          "risk_at_80cov": 0.0275
+        }
+      }
+    },
+    {
+      "source": "FakeOrReal",
+      "target": "LIAR",
+      "kind": "heterogeneous",
+      "seed": 7,
+      "n": 1279,
+      "accuracy": 0.4879,
+      "macro_f1": 0.4726,
+      "ece": 0.164,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4791,
+          "aurc": 0.537,
+          "risk_at_80cov": 0.5176
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.4995,
+          "aurc": 0.5158,
+          "risk_at_80cov": 0.5088
+        },
+        "prob_std": {
+          "error_auroc": 0.4766,
+          "aurc": 0.5388,
+          "risk_at_80cov": 0.5195
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4777,
+          "aurc": 0.5381,
+          "risk_at_80cov": 0.5215
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4761,
+          "aurc": 0.5392,
+          "risk_at_80cov": 0.5146
+        },
+        "structured_spar": {
+          "error_auroc": 0.5098,
+          "aurc": 0.5002,
+          "risk_at_80cov": 0.5156
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.4761,
+          "aurc": 0.5257,
+          "risk_at_80cov": 0.5205
+        },
+        "entropy": {
+          "error_auroc": 0.4761,
+          "aurc": 0.5257,
+          "risk_at_80cov": 0.5205
+        },
+        "combined_stack": {
+          "error_auroc": 0.4784,
+          "aurc": 0.5231,
+          "risk_at_80cov": 0.5205
+        }
+      }
+    },
+    {
+      "source": "FakeOrReal",
+      "target": "OpSpam",
+      "kind": "heterogeneous",
+      "seed": 7,
+      "n": 240,
+      "accuracy": 0.5,
+      "macro_f1": 0.3333,
+      "ece": 0.3287,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4107,
+          "aurc": 0.5366,
+          "risk_at_80cov": 0.526
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.5084,
+          "aurc": 0.4663,
+          "risk_at_80cov": 0.474
+        },
+        "prob_std": {
+          "error_auroc": 0.4788,
+          "aurc": 0.5013,
+          "risk_at_80cov": 0.5052
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4657,
+          "aurc": 0.5089,
+          "risk_at_80cov": 0.5208
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4908,
+          "aurc": 0.4998,
+          "risk_at_80cov": 0.5
+        },
+        "structured_spar": {
+          "error_auroc": 0.4923,
+          "aurc": 0.4904,
+          "risk_at_80cov": 0.4948
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5701,
+          "aurc": 0.4481,
+          "risk_at_80cov": 0.474
+        },
+        "entropy": {
+          "error_auroc": 0.5701,
+          "aurc": 0.4481,
+          "risk_at_80cov": 0.474
+        },
+        "combined_stack": {
+          "error_auroc": 0.5831,
+          "aurc": 0.4349,
+          "risk_at_80cov": 0.4635
+        }
+      }
+    },
+    {
+      "source": "FakeOrReal",
+      "target": "FakeOrReal",
+      "kind": "heterogeneous",
+      "seed": 7,
+      "n": 909,
+      "accuracy": 0.9483,
+      "macro_f1": 0.9483,
+      "ece": 0.1399,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.3992,
+          "aurc": 0.0833,
+          "risk_at_80cov": 0.0563
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.6701,
+          "aurc": 0.0268,
+          "risk_at_80cov": 0.0316
+        },
+        "prob_std": {
+          "error_auroc": 0.5572,
+          "aurc": 0.0444,
+          "risk_at_80cov": 0.0495
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.5513,
+          "aurc": 0.045,
+          "risk_at_80cov": 0.0508
+        },
+        "focal_isolation": {
+          "error_auroc": 0.5615,
+          "aurc": 0.0435,
+          "risk_at_80cov": 0.0495
+        },
+        "structured_spar": {
+          "error_auroc": 0.3185,
+          "aurc": 0.0961,
+          "risk_at_80cov": 0.0618
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.8893,
+          "aurc": 0.0087,
+          "risk_at_80cov": 0.0151
+        },
+        "entropy": {
+          "error_auroc": 0.8893,
+          "aurc": 0.0087,
+          "risk_at_80cov": 0.0151
+        },
+        "combined_stack": {
+          "error_auroc": 0.9088,
+          "aurc": 0.0074,
+          "risk_at_80cov": 0.0082
+        }
+      }
+    },
+    {
+      "source": "FakeOrReal",
+      "target": "LIAR",
+      "kind": "homogeneous",
+      "seed": 7,
+      "n": 1279,
+      "accuracy": 0.4488,
+      "macro_f1": 0.3644,
+      "ece": 0.2263,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.4898,
+          "aurc": 0.556,
+          "risk_at_80cov": 0.5449
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.4872,
+          "aurc": 0.5389,
+          "risk_at_80cov": 0.5625
+        },
+        "prob_std": {
+          "error_auroc": 0.4919,
+          "aurc": 0.5549,
+          "risk_at_80cov": 0.5488
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.4909,
+          "aurc": 0.5549,
+          "risk_at_80cov": 0.5479
+        },
+        "focal_isolation": {
+          "error_auroc": 0.4924,
+          "aurc": 0.5549,
+          "risk_at_80cov": 0.5469
+        },
+        "structured_spar": {
+          "error_auroc": 0.496,
+          "aurc": 0.5408,
+          "risk_at_80cov": 0.5596
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5007,
+          "aurc": 0.5374,
+          "risk_at_80cov": 0.5625
+        },
+        "entropy": {
+          "error_auroc": 0.5007,
+          "aurc": 0.5374,
+          "risk_at_80cov": 0.5625
+        },
+        "combined_stack": {
+          "error_auroc": 0.5031,
+          "aurc": 0.5345,
+          "risk_at_80cov": 0.5605
+        }
+      }
+    },
+    {
+      "source": "FakeOrReal",
+      "target": "OpSpam",
+      "kind": "homogeneous",
+      "seed": 7,
+      "n": 240,
+      "accuracy": 0.5083,
+      "macro_f1": 0.3516,
+      "ece": 0.2411,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.5997,
+          "aurc": 0.4037,
+          "risk_at_80cov": 0.4688
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.4959,
+          "aurc": 0.4625,
+          "risk_at_80cov": 0.474
+        },
+        "prob_std": {
+          "error_auroc": 0.6034,
+          "aurc": 0.3989,
+          "risk_at_80cov": 0.4635
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.6018,
+          "aurc": 0.4016,
+          "risk_at_80cov": 0.4635
+        },
+        "focal_isolation": {
+          "error_auroc": 0.6045,
+          "aurc": 0.398,
+          "risk_at_80cov": 0.4688
+        },
+        "structured_spar": {
+          "error_auroc": 0.5938,
+          "aurc": 0.4043,
+          "risk_at_80cov": 0.474
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.5388,
+          "aurc": 0.447,
+          "risk_at_80cov": 0.4792
+        },
+        "entropy": {
+          "error_auroc": 0.5388,
+          "aurc": 0.447,
+          "risk_at_80cov": 0.4792
+        },
+        "combined_stack": {
+          "error_auroc": 0.5292,
+          "aurc": 0.459,
+          "risk_at_80cov": 0.4948
+        }
+      }
+    },
+    {
+      "source": "FakeOrReal",
+      "target": "FakeOrReal",
+      "kind": "homogeneous",
+      "seed": 7,
+      "n": 909,
+      "accuracy": 0.9296,
+      "macro_f1": 0.9296,
+      "ece": 0.1491,
+      "scores": {
+        "disagreement_js": {
+          "error_auroc": 0.5992,
+          "aurc": 0.0536,
+          "risk_at_80cov": 0.0577
+        },
+        "vote_disagreement": {
+          "error_auroc": 0.6068,
+          "aurc": 0.0536,
+          "risk_at_80cov": 0.0591
+        },
+        "prob_std": {
+          "error_auroc": 0.6748,
+          "aurc": 0.0386,
+          "risk_at_80cov": 0.0495
+        },
+        "max_pair_diff": {
+          "error_auroc": 0.6747,
+          "aurc": 0.0385,
+          "risk_at_80cov": 0.0495
+        },
+        "focal_isolation": {
+          "error_auroc": 0.6766,
+          "aurc": 0.0385,
+          "risk_at_80cov": 0.0508
+        },
+        "structured_spar": {
+          "error_auroc": 0.3174,
+          "aurc": 0.1218,
+          "risk_at_80cov": 0.0797
+        },
+        "confidence_1msp": {
+          "error_auroc": 0.8776,
+          "aurc": 0.013,
+          "risk_at_80cov": 0.0275
+        },
+        "entropy": {
+          "error_auroc": 0.8776,
+          "aurc": 0.013,
+          "risk_at_80cov": 0.0275
+        },
+        "combined_stack": {
+          "error_auroc": 0.8771,
+          "aurc": 0.013,
+          "risk_at_80cov": 0.0275
+        }
+      }
+    }
+  ],
+  "bootstrap_seed42": {
+    "LIAR->LIAR": {
+      "auroc_hetero_combined_minus_homo_combined": {
+        "diff": 0.0319,
+        "ci95": [
+          0.0031,
+          0.059
+        ]
+      },
+      "auroc_hetero_combined_minus_confidence": {
+        "diff": 0.0042,
+        "ci95": [
+          -0.0125,
+          0.021
+        ]
+      },
+      "auroc_structured_minus_confidence": {
+        "diff": -0.1967,
+        "ci95": [
+          -0.2494,
+          -0.1447
+        ]
+      }
+    },
+    "LIAR->OpSpam": {
+      "auroc_hetero_combined_minus_homo_combined": {
+        "diff": 0.0218,
+        "ci95": [
+          -0.0698,
+          0.1098
+        ]
+      },
+      "auroc_hetero_combined_minus_confidence": {
+        "diff": 0.0197,
+        "ci95": [
+          -0.0258,
+          0.0607
+        ]
+      },
+      "auroc_structured_minus_confidence": {
+        "diff": -0.008,
+        "ci95": [
+          -0.1166,
+          0.0939
+        ]
+      }
+    },
+    "LIAR->FakeOrReal": {
+      "auroc_hetero_combined_minus_homo_combined": {
+        "diff": 0.0085,
+        "ci95": [
+          -0.0379,
+          0.0562
+        ]
+      },
+      "auroc_hetero_combined_minus_confidence": {
+        "diff": 0.0148,
+        "ci95": [
+          -0.0046,
+          0.0351
+        ]
+      },
+      "auroc_structured_minus_confidence": {
+        "diff": -0.1388,
+        "ci95": [
+          -0.198,
+          -0.0813
+        ]
+      }
+    },
+    "OpSpam->LIAR": {
+      "auroc_hetero_combined_minus_homo_combined": {
+        "diff": 0.0142,
+        "ci95": [
+          -0.0154,
+          0.0431
+        ]
+      },
+      "auroc_hetero_combined_minus_confidence": {
+        "diff": -0.0163,
+        "ci95": [
+          -0.0417,
+          0.0081
+        ]
+      },
+      "auroc_structured_minus_confidence": {
+        "diff": -0.1004,
+        "ci95": [
+          -0.1539,
+          -0.0479
+        ]
+      }
+    },
+    "OpSpam->OpSpam": {
+      "auroc_hetero_combined_minus_homo_combined": {
+        "diff": 0.1007,
+        "ci95": [
+          -0.0069,
+          0.2273
+        ]
+      },
+      "auroc_hetero_combined_minus_confidence": {
+        "diff": -0.0023,
+        "ci95": [
+          -0.0393,
+          0.0345
+        ]
+      },
+      "auroc_structured_minus_confidence": {
+        "diff": -0.4529,
+        "ci95": [
+          -0.6297,
+          -0.2784
+        ]
+      }
+    },
+    "OpSpam->FakeOrReal": {
+      "auroc_hetero_combined_minus_homo_combined": {
+        "diff": -0.1063,
+        "ci95": [
+          -0.1445,
+          -0.0692
+        ]
+      },
+      "auroc_hetero_combined_minus_confidence": {
+        "diff": 0.03,
+        "ci95": [
+          0.0031,
+          0.0565
+        ]
+      },
+      "auroc_structured_minus_confidence": {
+        "diff": 0.0656,
+        "ci95": [
+          -0.0074,
+          0.136
+        ]
+      }
+    },
+    "FakeOrReal->LIAR": {
+      "auroc_hetero_combined_minus_homo_combined": {
+        "diff": -0.0028,
+        "ci95": [
+          -0.0346,
+          0.0319
+        ]
+      },
+      "auroc_hetero_combined_minus_confidence": {
+        "diff": 0.0018,
+        "ci95": [
+          -0.0107,
+          0.0138
+        ]
+      },
+      "auroc_structured_minus_confidence": {
+        "diff": 0.0391,
+        "ci95": [
+          -0.0061,
+          0.0837
+        ]
+      }
+    },
+    "FakeOrReal->OpSpam": {
+      "auroc_hetero_combined_minus_homo_combined": {
+        "diff": -0.0002,
+        "ci95": [
+          -0.0684,
+          0.0543
+        ]
+      },
+      "auroc_hetero_combined_minus_confidence": {
+        "diff": 0.0069,
+        "ci95": [
+          0.0009,
+          0.0136
+        ]
+      },
+      "auroc_structured_minus_confidence": {
+        "diff": -0.0731,
+        "ci95": [
+          -0.1978,
+          0.052
+        ]
+      }
+    },
+    "FakeOrReal->FakeOrReal": {
+      "auroc_hetero_combined_minus_homo_combined": {
+        "diff": 0.0758,
+        "ci95": [
+          0.0398,
+          0.113
+        ]
+      },
+      "auroc_hetero_combined_minus_confidence": {
+        "diff": 0.0215,
+        "ci95": [
+          0.0091,
+          0.0338
+        ]
+      },
+      "auroc_structured_minus_confidence": {
+        "diff": -0.5909,
+        "ci95": [
+          -0.6932,
+          -0.4764
+        ]
+      }
+    }
+  }
+}
